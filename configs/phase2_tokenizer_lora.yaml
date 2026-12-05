@@ -1,17 +1,23 @@
-# Phase 2: Tokenizer and LoRA Configuration (High-End Production Setup)
 tokenizer:
-  corpus_path: "data/urdu_wikipedia_corpus.txt" 
-  vocab_size: 5000
-  output_dir: "data/tokenizer"
-
+  corpus_path: data/clean_5k/passages.jsonl
+  text_dump_path: data/urdu_tokenizer_corpus.txt
+  vocab_size: 32000
+  byte_level: true
+  output_dir: data/tokenizer_5k
 lora:
-  base_model_name: "Qwen/Qwen2.5-0.5B" 
-  lora_r: 16
-  lora_alpha: 32
-  lora_dropout: 0.05
-  target_modules: 
-    - "q_proj"
-    - "v_proj"
-    - "k_proj"
-    - "o_proj"
-  output_dir: "data/lora_model"
+  base_model_name: Qwen/Qwen2.5-0.5B
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+  output_dir: data/lora_model
+cpt:
+  tokenizer_dir: data/tokenizer_5k_hf
+  output_dir: runs/cpt_urdu_5k
+  max_length: 256
+  batch_size: 4
+  grad_accum: 4
+  learning_rate: 0.0002
+  epochs: 1.0
+  eval_fraction: 0.02
+  seed: 42

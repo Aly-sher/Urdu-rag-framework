@@ -1,0 +1,31 @@
+# configs/phase2_tokenizer_lora.yaml
+
+# --- Tokenizer Configuration (New Architecture) ---
+tokenizer:
+  # We adopt the base model's native multilingual tokenizer to preserve cross-lingual priors
+  base_model_name: "Qwen/Qwen2.5-0.5B" 
+  output_dir: "data/tokenizer"
+  # We only extend it with specific RAG control tokens
+  special_tokens:
+    - "<CONTEXT>"
+    - "</CONTEXT>"
+    - "<QUERY>"
+    - "</QUERY>"
+    - "<ANSWER>"
+
+# --- LoRA Configuration ---
+lora:
+  base_model_name: "Qwen/Qwen2.5-0.5B"
+  lora_r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  # Targeting both Attention and MLP layers for better language injection
+  target_modules: 
+    - "q_proj"
+    - "k_proj"
+    - "v_proj"
+    - "o_proj"
+    - "gate_proj"
+    - "up_proj"
+    - "down_proj"
+  output_dir: "data/lora_model"

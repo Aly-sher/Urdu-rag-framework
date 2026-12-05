@@ -1,72 +1,53 @@
-"""
-Strict configuration schemas for the Urdu RAG Framework.
-Uses Pydantic to ensure type safety and validate all parameters before execution.
-"""
-from pydantic import BaseModel, Field, FilePath, DirectoryPath
-from typing import List, Optional
+from __future__ import annotations
+
 from pathlib import Path
+from typing import List, Optional
+
+from pydantic import BaseModel, Field
 
 
 class TypologyConfig(BaseModel):
-    """Configuration for Phase 1: Typological Alignment and Procrustes Matrix."""
-    target_lang: str = Field(default="urd", description="ISO 639-3 code for the target language")
-    anchor_langs: List[str] = Field(
-        default=["hin", "fas", "eng"], 
-        description="List of ISO 639-3 codes for candidate anchor languages"
-    )
-    feature_sets: List[str] = Field(
-        default=["syntax_average", "phonology_average"], 
-        description="URIEL+ feature sets to extract for distance calculation"
-    )
-    output_dir: Path = Field(default=Path("data/typology"), description="Directory to save Procrustes matrices")
+    target_lang: str = "urd"
+    anchor_langs: List[str] = Field(default_factory=lambda: ["hin", "fas", "eng"])
+    min_overlap: int = 20
 
 
 class TokenizerConfig(BaseModel):
-    """Configuration for Phase 2A: Custom BPE Tokenizer Training."""
-    corpus_path: FilePath = Field(description="Absolute or relative path to the raw Urdu text corpus")
-    vocab_size: int = Field(default=32000, description="Target vocabulary size for the BPE tokenizer", ge=1000)
-    output_dir: Path = Field(default=Path("data/tokenizer"), description="Directory to save the trained tokenizer")
+    corpus_path: Path = Path("data/urdu_passages.jsonl")
+    text_dump_path: Path = Path("data/urdu_tokenizer_corpus.txt")
+    vocab_size: int = 32000
+    byte_level: bool = True
+    output_dir: Path = Path("data/tokenizer")
 
 
 class LoRAConfig(BaseModel):
-    """Configuration for Phase 2B: LoRA Adapter Initialization."""
-    base_model_name: str = Field(default="Qwen/Qwen2.5-0.5B", description="Hugging Face model ID for the base model")
-    lora_r: int = Field(default=16, description="Rank of the LoRA update matrices", ge=1)
-    lora_alpha: int = Field(default=32, description="Scaling factor for LoRA weights", ge=1)
-    lora_dropout: float = Field(default=0.05, description="Dropout probability for LoRA layers", ge=0.0, le=1.0)
-    target_modules: List[str] = Field(
-        default=["q_proj", "v_proj", "k_proj", "o_proj"], 
-        description="Names of the transformer modules to apply LoRA to"
-    )
-    output_dir: Path = Field(default=Path("data/lora_model"), description="Directory to save the LoRA-adapted model")
+    base_model_name: str = "Qwen/Qwen2.5-0.5B"
+    r: int = 16
+    alpha: int = 32
+    dropout: float = 0.05
+    # Attention AND MLP projections (the original config listed attention only while the README claimed both).
+    target_modules: List[str] = Field(default_factory=lambda: ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"])
+    output_dir: Path = Path("data/lora_model")
 
 
-class Phase2Config(BaseModel):
-    """Wrapper config for Phase 2 to load both Tokenizer and LoRA configs from one YAML."""
-    tokenizer: TokenizerConfig
-    lora: LoRAConfig
+class CPTConfig(BaseModel):
+    tokenizer_dir: Path = Path("data/tokenizer")
+    output_dir: Path = Path("runs/cpt")
+    max_length: int = 256
+    batch_size: int = 4
+    grad_accum: int = 4
+    learning_rate: float = 2e-4
+    epochs: float = 1.0
+    max_steps: Optional[int] = None          # None = use epochs
+    eval_fraction: float = 0.02
+    seed: int = 42
 
-class EmbeddingConfig(BaseModel):
-    """Configuration for the Bi-Encoder (Contrastive Retrieval) training."""
-    base_model_name: str = Field(
-        default="sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
-        description="Multilingual base model to fine-tune for Urdu embeddings"
-    )
-    learning_rate: float = Field(default=2e-5, ge=1e-6)
-    batch_size: int = Field(default=32, ge=1)
-    epochs: int = Field(default=3, ge=1)
-    output_dir: Path = Field(default=Path("data/embedder"))
 
-class RerankerConfig(BaseModel):
-    """Configuration for the Cross-Encoder Reranker."""
-    base_model_name: str = Field(
-        default="cross-encoder/ms-marco-MiniLM-L-12-v2",
-        description="Cross-encoder base model for high-precision reranking"
-    )
-    top_k: int = Field(default=3, ge=1, description="Number of final documents to pass to the LLM")
-    output_dir: Path = Field(default=Path("data/reranker"))
-
-class Phase3Config(BaseModel):
-    """Wrapper config for Phase 3."""
-    embedding: EmbeddingConfig
-    reranker: RerankerConfig
+class RetrievalConfig(BaseModel):
+    base_model_name: str = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+    output_dir: Path = Path("data/bi_encoder")
+    epochs: int = 3
+    batch_size: int = 32
+    learning_rate: float = 2e-5
+    max_seq_length: int = 256
+    seed: int = 42

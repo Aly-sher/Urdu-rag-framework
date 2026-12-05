@@ -1,68 +1,63 @@
-import logging
-import torch
-from pathlib import Path
-from typing import List, Tuple
-from transformers import AutoModelForCausalLM, AutoTokenizer, PreTrainedTokenizerFast
+"""Grounded answer generation: prompt building, abstention and citation checks are pure and tested; the LLM call is optional."""
+from __future__ import annotations
 
-logger = logging.getLogger(__name__)
+import re
+from dataclasses import dataclass
+from typing import Sequence
+
+ABSTAIN_MESSAGE = "معذرت، فراہم کردہ دستاویزات میں اس سوال کا جواب موجود نہیں ہے۔"   # 'Sorry, the provided documents do not contain the answer.'
+_CITE = re.compile(r"\[(\d+)\]")
+
+
+@dataclass(frozen=True)
+class Context:
+    doc_id: str
+    text: str
+    score: float
+
+
+def should_abstain(contexts: Sequence[Context], min_score: float) -> bool:
+    """Deterministic abstention: no context, or the best retrieval score is below the threshold (tune on the dev split)."""
+    return not contexts or max(c.score for c in contexts) < min_score
+
+
+def build_prompt(query: str, contexts: Sequence[Context]) -> str:
+    numbered = "\n\n".join(f"[{i}] {c.text}" for i, c in enumerate(contexts, start=1))
+    return ("آپ ایک احتیاط سے جواب دینے والے معاون ہیں۔ صرف نیچے دیے گئے حوالوں کی بنیاد پر اردو میں جواب دیں۔ "
+            "ہر دعوے کے بعد حوالہ نمبر [1] کی شکل میں لکھیں۔ اگر جواب حوالوں میں نہیں ہے تو صاف کہہ دیں کہ جواب موجود نہیں۔\n\n"
+            f"حوالے:\n{numbered}\n\nسوال: {query}\n\nجواب:")
+
+
+def extract_citations(answer: str) -> list[int]:
+    return sorted({int(m) for m in _CITE.findall(answer)})
+
+
+def invalid_citations(answer: str, n_contexts: int) -> list[int]:
+    """Citation numbers that point to a passage that was never provided."""
+    return [c for c in extract_citations(answer) if not 1 <= c <= n_contexts]
+
 
 class UrduRAGGenerator:
-    """
-    The 'G' in RAG. Takes retrieved context and a query, formats a grounded prompt,
-    and generates an answer using the LoRA-adapted LLM.
-    """
-    
-    def __init__(self, model_dir: Path, tokenizer_dir: Path, device: str = "cuda" if torch.cuda.is_available() else "cpu"):
-        self.device = device
-        logger.info(f"Loading RAG Generator from {model_dir} on {device}...")
-        
-        # Load the custom Urdu tokenizer trained in Phase 2
-        self.tokenizer = PreTrainedTokenizerFast.from_pretrained(str(tokenizer_dir))
-        
-        # Load the base model (with LoRA adapters if they were merged/saved in the dir)
-        self.model = AutoModelForCausalLM.from_pretrained(
-            str(model_dir), 
-            torch_dtype=torch.float16 if device == "cuda" else torch.float32,
-            device_map="auto" if device == "cuda" else None
-        )
-        if device == "cpu":
-            self.model.to(self.device)
-            
-        self.model.eval()
-        logger.info("✅ RAG Generator loaded successfully.")
+    """Loads a causal LM (a hub model name or a merged local model directory) and answers from retrieved contexts."""
 
-    def _build_prompt(self, query: str, contexts: List[Tuple[str, float]]) -> str:
-        """
-        Formats the retrieved documents and query into a strict, grounded Urdu prompt.
-        """
-        prompt = "آپ ایک ماہر اردو اسسٹنٹ ہیں۔ درج ذیل حوالہ جات کی بنیاد پر سوال کا جواب دیں۔ اگر جواب حوالہ جات میں موجود نہیں ہے، تو واضح طور پر بتا دیں کہ معلومات دستیاب نہیں ہے۔\n\n"
-        
-        for i, (doc, score) in enumerate(contexts, 1):
-            prompt += f"حوالہ {i}: {doc}\n"
-            
-        prompt += f"\nسوال: {query}\nجواب:"
-        return prompt
+    def __init__(self, model_name_or_dir: str, device: str | None = None, max_new_tokens: int = 256):
+        import torch
+        from transformers import AutoModelForCausalLM, AutoTokenizer
 
-    def generate_answer(self, query: str, contexts: List[Tuple[str, float]], max_new_tokens: int = 256) -> str:
-        """
-        Generates a grounded answer based on the retrieved contexts.
-        """
-        prompt = self._build_prompt(query, contexts)
-        
+        self.device = device or ("cuda" if torch.cuda.is_available() else "cpu")
+        self.tokenizer = AutoTokenizer.from_pretrained(model_name_or_dir)
+        self.model = AutoModelForCausalLM.from_pretrained(model_name_or_dir).to(self.device).eval()
+        self.max_new_tokens = max_new_tokens
+
+    def answer(self, query: str, contexts: Sequence[Context], min_score: float = 0.0) -> dict:
+        if should_abstain(contexts, min_score):
+            return {"answer": ABSTAIN_MESSAGE, "abstained": True, "invalid_citations": [], "prompt": None}
+        import torch
+
+        prompt = build_prompt(query, contexts)
         inputs = self.tokenizer(prompt, return_tensors="pt").to(self.device)
-        
         with torch.no_grad():
-            outputs = self.model.generate(
-                **inputs,
-                max_new_tokens=max_new_tokens,
-                temperature=0.3, # Low temperature for factual RAG generation
-                top_p=0.9,
-                do_sample=True,
-                pad_token_id=self.tokenizer.eos_token_id
-            )
-            
-        # Decode only the newly generated tokens
-        generated_tokens = outputs[0][inputs['input_ids'].shape[1]:]
-        answer = self.tokenizer.decode(generated_tokens, skip_special_tokens=True).strip()
-        
-        return answer
+            out = self.model.generate(**inputs, max_new_tokens=self.max_new_tokens, do_sample=False,
+                                      pad_token_id=self.tokenizer.pad_token_id or self.tokenizer.eos_token_id)
+        text = self.tokenizer.decode(out[0][inputs["input_ids"].shape[1]:], skip_special_tokens=True).strip()
+        return {"answer": text, "abstained": False, "invalid_citations": invalid_citations(text, len(contexts)), "prompt": prompt}

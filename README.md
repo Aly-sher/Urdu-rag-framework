@@ -1,121 +1,176 @@
 ﻿# Urdu-RAG Framework
-### A Typology-Driven Retrieval-Augmented Generation Pipeline for Low-Resource Languages
 
-[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-[![arXiv](https://img.shields.io/badge/arXiv-Pending-b31b1b.svg)]()
+**A typology-informed retrieval and evaluation framework for Urdu RAG. Research in progress.**
 
-> **Abstract:** While recent monolingual Urdu Large Language Models (e.g., Qalb-8B, Alif-1.0) have achieved state-of-the-art performance in generative tasks, they remain highly susceptible to factual hallucinations in specialized, localized domains due to reliance on parametric memory. This repository introduces a rigorous, end-to-end Retrieval-Augmented Generation (RAG) framework specifically architected for Urdu. By integrating strict $n$-gram data decontamination, typological proximity ranking, parameter-efficient Continual Pre-Training (CPT), and a two-stage cascade retrieval system (BM25 Hard-Negative Mining $\rightarrow$ Cross-Encoder Reranking), this framework provides a mathematically grounded, reproducible pipeline for low-resource RAG.
+[![CI](https://github.com/Aly-sher/Urdu-rag-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/Aly-sher/Urdu-rag-framework/actions)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
----
+> **Status: no published results yet.** The retrieval, evaluation and text-processing core is implemented and tested.
+> Continual pre-training and bi-encoder training are experimental and have not been run at meaningful scale.
+> The only benchmark in the repo is a 5-query smoke test. There is no paper. Run `urdu-rag status` for the live list.
 
-## 🏛️ Architecture & Key Contributions
+## Why this exists
 
-Unlike standard RAG implementations that rely on off-the-shelf English embedding models, this framework is built from the ground up to address the specific morphological and semantic challenges of the Urdu language:
+Generic RAG tooling fails quietly on Urdu: letter variants (Arabic *yeh/kaf/heh* typed for Urdu forms), optional diacritics,
+two digit systems, PDF text that arrives as presentation-form glyphs, inconsistent spacing, Roman-Urdu queries, and tokenizers that
+spend several tokens per word. This project makes each of those a switchable, tested, ablatable step, and pairs it with an evaluation
+harness that reports confidence intervals instead of single numbers.
 
-1. **Strict Data Hygiene & Decontamination:** Implements a pure-Python Unicode heuristic filter to eliminate code-switched noise, combined with strict $n$-gram overlap decontamination to prevent evaluation data leakage during Continual Pre-Training (CPT).
-2. **Typological Proximity Ranking & Ablation:** Utilizes the URIEL+ database to compute geometric distances between language feature vectors, identifying the optimal donor language (Hindi) for cross-lingual embedding initialization. Includes a built-in ablation mode to compare Typology-Init vs. Random-Init training loss.
-3. **Parameter-Efficient Adaptation:** Employs Low-Rank Adaptation (LoRA) targeting both attention and MLP projection matrices, restricting trainable parameters to $<1\%$ of the base model to prevent catastrophic forgetting of foundational reasoning capabilities.
-4. **Cascade Contrastive Retrieval:** 
-   - *Stage 1:* A BM25 index mines "Hard Negatives" (documents with high lexical overlap but low semantic relevance) to train a Bi-Encoder using InfoNCE loss, forcing deep Urdu semantic understanding.
-   - *Stage 2:* A Cross-Encoder reranker processes the top-$k$ candidates via deep cross-attention to maximize retrieval precision before LLM injection.
-5. **Standard IR Evaluation & Hallucination Mitigation:** Built-in computation of industry-standard Information Retrieval metrics (Recall@$k$, MRR, nDCG@$k$), alongside a dedicated Faithfulness Evaluator that measures how well generated answers are grounded in the retrieved context.
+## Two tracks
 
----
+* **Track A (core, implemented): retrieval and evaluation.** Normalisation, passage chunking, decontamination, BM25 / dense / hybrid
+  retrieval, a benchmark format with a frozen-test fingerprint, ranking metrics with bootstrap CIs and paired tests, grounded
+  generation with deterministic abstention and citation checks.
+* **Track B (experimental): typology-informed adaptation.** Typological distance between languages, tokenizer training, embedding
+  initialisation for a replaced tokenizer, LoRA continual pre-training. The typology-*informed* initialisation (WECHSEL-style) is
+  **planned, not implemented**. What exists is a real `mean` vs `random` initialisation comparison to serve as its baseline.
 
-## 🛠️ Installation
+## Component status
 
-This framework is built as a standard, pip-installable Python package. 
+| Component | Status |
+|---|---|
+| Urdu normalisation, tokeniser, sentence splitter | implemented and tested |
+| Passage chunking, corpus I/O, Wikipedia fetch (random sample) | implemented (fetch needs network) |
+| Decontamination (normalised n-grams), query-leakage guard | implemented and tested |
+| Benchmark format, loader, validator, frozen-test fingerprint | implemented and tested |
+| BM25 (native), dense (pluggable, cached), RRF hybrid | implemented and tested (real dense models need `[ml]`) |
+| Recall@k, MRR@10, nDCG@10, bootstrap CIs, paired bootstrap | implemented and tested |
+| BM25 hard-negative mining with false-negative filters | implemented and tested |
+| Data pipeline: quality gate, language check, exact and near dedup, PII scrub, chunking, funnel report, manifest | implemented and tested (heuristic language ID; see limitations) |
+| Licence register and checker | implemented (register rows are drafts: a person must verify each) |
+| Typology distances (features observed in both languages only) | implemented and tested |
+| Tokenizer training, fertility (tokens per word) | implemented and tested |
+| Embedding init: `random`, `mean` (subword-mean) | numpy parts tested; torch wrapper experimental |
+| LoRA setup, continual pre-training, bi-encoder training | **experimental, not run in CI** |
+| Grounded generation (prompt, abstention, citation checks) | implemented and tested (LLM call needs `[ml]`) |
+| Lexical groundedness proxy | implemented, **a proxy, not faithfulness** |
+| Cross-encoder reranker | planned |
+| WECHSEL / typology-informed initialisation | planned |
+| NLI-based faithfulness evaluation | planned |
+| Human-verified Urdu benchmark (300+ questions) | planned |
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Aly-sher/Urdu-rag-framework.git
-   cd Urdu-rag-framework
+## Install
 
-2. Create and activate a virtual environment (Python 3.10+ recommended):
-   ```bash
-   python -m venv .venv
-   source .venv/bin/activate
-   On Windows: .venv\Scripts\activate
+```bash
+git clone https://github.com/Aly-sher/Urdu-rag-framework.git && cd Urdu-rag-framework
+python -m venv .venv && source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -e ".[dev,tok,typology]"                    # light: tests, BM25, evaluation, typology. No torch.
+pip install -e ".[ml]"                                  # add for dense retrieval, training, generation, data download
+pytest -q
+```
 
-3. Install the framework and all dependencies in editable mode:
-   ```bash
-   pip install -e .
----   
-## 🚀 Reproducing the Pipeline
-The framework exposes a professional Command Line Interface (CLI) via the urdu-rag command. You can execute the entire research pipeline sequentially:
-# Phase 1: Data Fetching & Typological Alignment
+## Quickstart (works offline, light install)
 
-Fetch and clean the Urdu Wikipedia/OSCAR corpus
-urdu-rag fetch-data --samples 500
+```console
+$ urdu-rag retrieve "پاکستان کا قومی کھیل کیا ہے؟" --corpus data/benchmark_pilot/corpus.jsonl -k 2
+1. [p1_pos] score=5.139  پاکستان کا قومی کھیل ہاکی ہے۔
+2. [p1_neg] score=2.066  کرکٹ پاکستان میں سب سے زیادہ دیکھا جانے والا کھیل ہے۔
 
-Compute URIEL+ typological distances and identify the closest anchor language
-urdu-rag align-typology
+$ urdu-rag evaluate-retrieval --benchmark-dir data/benchmark_pilot
+queries evaluated: 5 (skipped, no relevant docs: 0)
+...
+WARNING: fewer than 30 queries. Intervals are very wide; treat as a smoke test, not evidence.
 
-# Phase 2: Tokenization & Continual Pre-Training (CPT)
+$ urdu-rag check-groundedness "علامہ اقبال لاہور میں پیدا ہوئے۔" "علامہ اقبال 9 نومبر 1877 کو سیالکوٹ میں پیدا ہوئے۔"
+score=0.75 fully_supported=False unsupported=['لاہور']
+```
 
-Train a custom Byte-Level BPE tokenizer optimized for the Nastaliq script
-urdu-rag train-tokenizer
+The pilot corpus has 10 documents, so near-perfect scores there mean nothing. The commands are real: they evaluate whatever run or
+benchmark you give them.
 
-Initialize the base model and inject LoRA adapters
-urdu-rag setup-lora
+## Commands
 
-Run Continual Pre-Training with Typological Initialization
-urdu-rag train-cpt
+| Command | What it does |
+|---|---|
+| `status` | Implemented / experimental / planned list |
+| `normalize-text TEXT` | Show normalised and tokenised text |
+| `fetch-data` | Random sample of Urdu Wikipedia, filtered and chunked into passages (needs `[ml]`, network) |
+| `decontaminate` | Drop passages sharing an n-gram with evaluation text (after normalisation) |
+| `fetch-hf` | Seeded, bounded sample from a Hugging Face dataset, tagged with source id and licence (needs `[ml]`, network) |
+| `clean` | Quality gate, language ID, exact dedup, PII scrub, normalise, chunk, near-dedup; writes passages, funnel, audit sample, manifest |
+| `dedup`, `scrub-pii` | The dedup and PII stages on their own |
+| `data-report` | Counts, length distribution, source and licence mix, cleaning funnel |
+| `validate-licences`, `check-licences` | Validate `docs/licence_register.csv`; require a register row for every source in a passages file |
+| `validate-benchmark DIR` | Structural checks and frozen-test fingerprint |
+| `retrieve QUERY` | Top-k passages with `--method bm25|dense|hybrid` |
+| `evaluate-retrieval` | Metrics with bootstrap CIs for a benchmark + method, or for `--run-file` + `--qrels-file` |
+| `evaluate-baseline` | BM25 vs off-the-shelf dense on the same queries with a paired bootstrap test (needs `[ml]`) |
+| `mine-hard-negatives` | BM25 hard negatives from `--pairs-file` (query, positive, optional answer), excluding likely false negatives |
+| `train-retriever` | InfoNCE bi-encoder training; refuses if any benchmark query is in the training data (experimental) |
+| `align-typology` | Rank anchor languages by typological distance to Urdu |
+| `train-tokenizer` | BPE tokenizer training, reports fertility |
+| `setup-lora`, `train-cpt` | LoRA and continual pre-training; `--init-strategy mean|random`, `--smoke-test` (experimental) |
+| `check-groundedness` | Lexical proxy: lists answer words absent from the context |
+| `generate` | Retrieve, then answer or abstain; `--no-llm` prints the prompt only |
 
-Run the Ablation Baseline (Random Initialization)
-urdu-rag train-cpt --ablation-random-init
+## Data pipeline
 
-# Phase 3: Retrieval & Contrastive Learning
+```
+fetch-hf -> clean (quality -> language -> exact dedup -> PII -> normalise -> chunk -> near dedup) -> data-report -> check-licences
+```
 
-Mine BM25 hard negatives from the corpus for InfoNCE contrastive training
-urdu-rag mine-hard-negatives
+`urdu-rag clean` writes `passages.jsonl`, `funnel.json` (documents in and out per stage, with reasons), `removed_sample.jsonl`
+(for the native-speaker audit) and `manifest.json` (input and output hashes, config, version). Identical input gives identical output.
+`make fetch clean report licences` runs the whole chain. The plan, thresholds and audit protocol are in the project's data roadmap.
 
-Train the Bi-Encoder using InfoNCE on real Urdu triplets
-urdu-rag train-retriever
+What the pipeline can and cannot do:
 
-# Phase 4: Evaluation & Generation
+* The language check is a function-word heuristic (Urdu vs Persian, Arabic, Shahmukhi Punjabi). It is a first filter; plug a trained model into the
+  `LangID` protocol for production.
+* Reversed PDF text is repaired when letters are reversed (function-word evidence) and, separately, when word order is reversed (terminal
+  punctuation or auxiliary-verb position). Both are heuristics; every repair is counted in the funnel for audit.
+* PII scrubbing covers phone numbers, CNICs, emails and IBANs in ASCII, Arabic-Indic and Persian digits. It does **not** find names or street
+  addresses. Review a sample by hand.
+* Every source needs a row in `docs/licence_register.csv` before use. Rows are drafts until a person marks them verified.
 
-Establish an off-the-shelf multilingual baseline for retrieval
-urdu-rag evaluate-baseline
+## Benchmark format
 
-Evaluate retrieval performance using standard IR metrics (Recall@k, MRR, nDCG)
-urdu-rag evaluate-retrieval
+`corpus.jsonl` (`id`, `text`), `queries.jsonl` (`qid`, `query`, `split` dev|test, `answerable`, `type`), `qrels.jsonl` (`qid`,
+`doc_id`, `rel`), `meta.json`. Freeze the test split by recording `benchmark_fingerprint` as `test_sha256` in `meta.json`;
+`validate-benchmark` then fails if a test query or label changes. `data/benchmark_pilot/` is 5 author-written queries with one
+annotator and no test split: a smoke test only.
 
-Test the Faithfulness/Hallucination evaluator
-urdu-rag test-faithfulness
+## Early observation (not a result)
 
-Run an end-to-end RAG query (Retrieval -> Reranking -> Generation)
-urdu-rag generate "پاکستان کا دارالحکومت کیا ہے؟"
+`urdu-rag align-typology` uses URIEL feature vectors through the `lang2vec` package, comparing only features observed for both
+languages (about 45 to 48 percent of the 131 syntax and phonology features):
 
----
-## 📊 Evaluation Metrics
-The framework includes a dedicated evaluation harness designed to rigorously benchmark the retrieval and generation stages against human-annotated Urdu query-document relevance sets.
+| Anchor | Mean abs. difference | Co-observed features |
+|---|---|---|
+| Punjabi (`pan`) | 0.048 | 62 |
+| Hindi (`hin`) | 0.056 | 63 |
+| Persian (`fas`) | 0.203 | 59 |
+| English (`eng`) | 0.265 | 63 |
+| Arabic (`ara`) | 0.463 | 58 |
 
-Supported metrics include:
+Hindi and Punjabi are nearly tied, so "Hindi is the closest language" depends on which anchors are compared and has no
+significance test. Arabic and Persian share Urdu's script yet are typologically far, which is why script and typology are kept
+separate. The `lang2vec` package ships the original URIEL data; check whether you are using URIEL+ before naming it in a paper.
+Whether typological distance predicts a useful embedding donor is an open experiment here, not a finding.
 
-- Recall@k: Measures the fraction of relevant documents retrieved in the top k results.
+## Known limitations
 
-- MRR (Mean Reciprocal Rank): Evaluates the rank of the first relevant document retrieved.
+* The pilot benchmark is tiny, single-annotator, and has no test split. No retrieval or generation results are claimed.
+* The groundedness proxy is lexical: a verbatim copy scores 1.0 and valid paraphrases are flagged. Use its `unsupported` list, not the score.
+* The stopword list is a seed list; have a native speaker review it. Negation (`نہیں`) is deliberately not a stopword.
+* The sentence splitter handles a small abbreviation list; other English abbreviations may split early.
+* `train-cpt`, `setup-lora`, `train-retriever`, dense retrieval with real models, generation with an LLM and the Wikipedia fetch need
+  `[ml]`, model downloads and ideally a GPU. They are not exercised in CI.
+* `lang2vec` pins `setuptools<81` (it imports `pkg_resources`) and installs a stray `lang2vec.py` into `bin/`; the code works around the latter.
 
-- nDCG@k (Normalized Discounted Cumulative Gain): Measures ranking quality by assigning higher relevance scores to documents appearing at the top of the list.
+## Roadmap
 
-- Faithfulness Score: A lexical-overlap proxy that measures the proportion of generated answer entities that are actually supported by the retrieved context, directly addressing the hallucination problem.
+1. Build the 300+ question human-verified Urdu benchmark (guidelines, two annotators, agreement, frozen test split).
+2. Baselines and ablations: normalisation rules, chunking, BM25 vs dense vs hybrid, reranking, with confidence intervals.
+3. Trained bi-encoder vs strong off-the-shelf baselines (it may not win; report either way).
+4. Grounding: NLI-based faithfulness, citation precision, abstention accuracy.
+5. Track B: WECHSEL-style / typology-informed initialisation against the `mean` and `random` baselines, with eval loss at real scale.
 
----
-## 📖 Citation
+## Citation
 
-If you use this framework, pipeline, or evaluation harness in your research, please cite our upcoming paper:
+There is no paper yet. Cite the software using `CITATION.cff`.
 
-  - author       = Ali Sher Khan Tareen
-  - title        = A Typology-Driven Retrieval-Augmented Generation Framework for Low-Resource Languages
-  - year         = 2026
-  - publisher    = https://github.com/Aly-sher
-  - journal      = https://github.com/Aly-sher/Urdu-rag-framework
-  - howpublished = https://github.com/Aly-sher/Urdu-rag-framework
-}
+## License
 
----
-
-## ⚖️ License
-This project is licensed under the MIT License - see the LICENSE file for details.
+MIT. See `LICENSE`. Text derived from Wikipedia is CC BY-SA 4.0; the fetch command records this in each passage's `license` field.

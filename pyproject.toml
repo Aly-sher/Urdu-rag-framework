@@ -4,24 +4,15 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "urdu-rag"
-version = "0.1.0"
-description = "A Typology-Driven Retrieval-Augmented Generation Framework for Low-Resource Languages (Urdu)"
+version = "0.3.0"
+description = "A typology-informed retrieval and evaluation framework for Urdu RAG (research in progress)"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [
     { name = "Ali Sher Khan Tareen" }
 ]
-keywords = [
-    "nlp",
-    "urdu",
-    "rag",
-    "retrieval-augmented-generation",
-    "low-resource-languages",
-    "llm",
-    "lora",
-    "typology"
-]
+keywords = ["nlp", "urdu", "rag", "retrieval-augmented-generation", "low-resource-languages", "llm", "lora", "typology"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Science/Research",
@@ -32,72 +23,55 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
 ]
 
-# --- Core Runtime Dependencies ---
+# --- Core runtime dependencies (light: tests, BM25 retrieval and evaluation need nothing heavier) ---
 dependencies = [
-    # CLI & Configuration
     "typer>=0.9.0",
     "rich>=13.0.0",
     "pyyaml>=6.0",
     "pydantic>=2.0.0",
+    "numpy>=1.24.0",
+]
 
-    # Core ML Stack (HuggingFace Ecosystem)
+[project.optional-dependencies]
+ml = [        # dense retrieval, training, generation, data download
     "torch>=2.1.0",
     "transformers>=4.40.0",
     "datasets>=2.18.0",
     "accelerate>=0.27.0",
     "peft>=0.10.0",
-    "safetensors>=0.4.0",      # CRITICAL: Required for modern model weight loading
-    "tokenizers>=0.15.0",      # CRITICAL: Required for custom BPE tokenizer training
-    "huggingface-hub>=0.20.0", # Explicitly for downloading models/datasets
-    "numpy>=1.24.0",
-    "scipy>=1.10.0",
-
-    # Retrieval & Embedding Stack
+    "safetensors>=0.4.0",
+    "huggingface-hub>=0.20.0",
     "sentence-transformers>=2.6.0",
-    "rank-bm25>=0.2.2",
-
-    # Typology & Linguistics
-    "lang2vec>=0.1.2",         # For URIEL distance matrices
-
-    # Utilities
-    "requests>=2.28.0",
-    "tqdm>=4.66.0",            # Progress bars for data processing
+    "tokenizers>=0.15.0",
+    "scipy>=1.10.0",
 ]
+tok = ["tokenizers>=0.15.0"]
+# lang2vec imports pkg_resources, which setuptools 81+ no longer ships; keep the pin until lang2vec is updated
+typology = ["lang2vec>=0.1.2", "scipy>=1.10.0", "setuptools<81"]
+dev = ["pytest>=7.4.0", "pytest-cov>=4.1.0", "ruff>=0.4.0"]
+eval = ["bert-score>=0.3.13", "rouge-score>=0.1.2", "evaluate>=0.4.1"]
+tracking = ["wandb>=0.16.0", "tensorboard>=2.15.0"]
 
-# --- Optional Dependencies (Keeps base install lightweight) ---
-[project.optional-dependencies]
-dev = [
-    "pytest>=7.4.0",
-    "pytest-cov>=4.1.0",
-]
-eval = [
-    # Advanced evaluation metrics requested by the reviewer
-    "bert-score>=0.3.13",
-    "rouge-score>=0.1.2",
-    "evaluate>=0.4.1",
-]
-tracking = [
-    # Experiment tracking requested by the reviewer
-    "wandb>=0.16.0",
-    "tensorboard>=2.15.0",
-]
-
-# --- CLI Entry Point ---
 [project.scripts]
 urdu-rag = "urdu_rag.cli:app"
 
-# --- Repository URLs ---
 [project.urls]
 Homepage = "https://github.com/Aly-sher/Urdu-rag-framework"
 Repository = "https://github.com/Aly-sher/Urdu-rag-framework"
 Issues = "https://github.com/Aly-sher/Urdu-rag-framework/issues"
 
-# --- Package Discovery (src/ layout) ---
 [tool.setuptools.packages.find]
 where = ["src"]
 
-# --- Pytest Configuration ---
+[tool.ruff]
+line-length = 140
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+ignore = ["E501", "B905", "B008", "E731"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 python_files = ["test_*.py"]
-addopts = "-v --tb=short"
+addopts = "--tb=short"

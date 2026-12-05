@@ -1,42 +1,40 @@
-# --- Python & Virtual Environments ---
-.venv/
-venv/
+﻿# Python
 __pycache__/
 *.py[cod]
 *$py.class
-*.egg-info/
-dist/
-build/
-.pytest_cache/
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
 
-# --- IDE & OS Files ---
+# Data and Models (too large for GitHub)
+data/
+runs/
+*.parquet
+*.jsonl
+*.bin
+*.safetensors
+
+# IDE
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# OS
 .DS_Store
 Thumbs.db
 
-# --- HuggingFace & ML Caches ---
-.cache/
-wandb/
-runs/
+# Logs
 *.log
+logs/
 
-# --- Heavy Data & Model Artifacts (CRITICAL) ---
-# Ignore all heavy data files, but keep small JSONL configs
-data/*.bin
-data/*.safetensors
-data/*.pt
-data/*.pth
-data/*.txt
-data/*.csv
-data/embedder/
-data/reranker/
-data/lora_model/
-data/tokenizer/
-data/lid.176.bin
+# Cache
+.cache/
+.huggingface/
 
-# Keep our tiny 5-line evaluation dataset for reproducibility
-!data/urdu_rag_eval.jsonl
-
-# --- Jupyter Notebooks (Optional, but good practice to hide checkpoints) ---
-.ipynb_checkpoints/
+# Temporary files
+*.tmp
+*.bak
