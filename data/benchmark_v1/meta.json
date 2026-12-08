@@ -1,0 +1,10 @@
+{
+  "name": "urdu-rag-benchmark-v1",
+  "description": "LEGAL-UQA (Pakistan Constitution QA)",
+  "source": "LEGAL-UQA (Faisal & Yousaf, 2024)",
+  "licence": "CC BY-SA 4.0",
+  "n_queries": 619,
+  "n_corpus": 305,
+  "dev_count": 495,
+  "test_count": 124
+}

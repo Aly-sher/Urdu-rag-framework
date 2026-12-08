@@ -1,0 +1,12 @@
+{"qid": "q1", "doc_id": "p1_pos", "rel": 2}
+{"qid": "q2", "doc_id": "p2_pos", "rel": 2}
+{"qid": "q3", "doc_id": "p3_pos", "rel": 2}
+{"qid": "q4", "doc_id": "p4_pos", "rel": 2}
+{"qid": "q5", "doc_id": "p5_pos", "rel": 2}
+{"qid": "q4", "doc_id": "p4_neg", "rel": 1}
+{"qid": "q1", "doc_id": "p1_pos", "rel": 1}
+{"qid": "q2", "doc_id": "p2_pos", "rel": 1}
+{"qid": "q3", "doc_id": "p3_pos", "rel": 1}
+{"qid": "q4", "doc_id": "p4_pos", "rel": 2}
+{"qid": "q4", "doc_id": "p4_neg", "rel": 1}
+{"qid": "q5", "doc_id": "p5_pos", "rel": 1}

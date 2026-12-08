@@ -1,0 +1,12 @@
+{
+  "name": "urdu-rag pilot (SMOKE TEST ONLY)",
+  "version": "0.0.1",
+  "language": "ur",
+  "license": "author-written sentences; check before redistribution",
+  "annotation": "single annotator (the repository author); no agreement statistics",
+  "notes": [
+    "5 queries: results from this set are not evidence of anything",
+    "q4: the original 'negative' arguably answers the question; graded rel=1 here",
+    "no test split yet: freeze one only after the full benchmark is built"
+  ]
+}

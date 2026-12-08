@@ -1,0 +1,1859 @@
+{
+  "legal_q0": {
+    "legal_p0": 2
+  },
+  "legal_q1": {
+    "legal_p1": 2
+  },
+  "legal_q2": {
+    "legal_p2": 2
+  },
+  "legal_q3": {
+    "legal_p3": 2
+  },
+  "legal_q4": {
+    "legal_p4": 2
+  },
+  "legal_q5": {
+    "legal_p5": 2
+  },
+  "legal_q6": {
+    "legal_p6": 2
+  },
+  "legal_q7": {
+    "legal_p7": 2
+  },
+  "legal_q8": {
+    "legal_p8": 2
+  },
+  "legal_q9": {
+    "legal_p9": 2
+  },
+  "legal_q10": {
+    "legal_p10": 2
+  },
+  "legal_q11": {
+    "legal_p11": 2
+  },
+  "legal_q12": {
+    "legal_p12": 2
+  },
+  "legal_q13": {
+    "legal_p13": 2
+  },
+  "legal_q14": {
+    "legal_p14": 2
+  },
+  "legal_q15": {
+    "legal_p15": 2
+  },
+  "legal_q16": {
+    "legal_p16": 2
+  },
+  "legal_q17": {
+    "legal_p17": 2
+  },
+  "legal_q18": {
+    "legal_p18": 2
+  },
+  "legal_q19": {
+    "legal_p19": 2
+  },
+  "legal_q20": {
+    "legal_p20": 2
+  },
+  "legal_q21": {
+    "legal_p21": 2
+  },
+  "legal_q22": {
+    "legal_p22": 2
+  },
+  "legal_q23": {
+    "legal_p23": 2
+  },
+  "legal_q24": {
+    "legal_p24": 2
+  },
+  "legal_q25": {
+    "legal_p25": 2
+  },
+  "legal_q26": {
+    "legal_p26": 2
+  },
+  "legal_q27": {
+    "legal_p27": 2
+  },
+  "legal_q28": {
+    "legal_p28": 2
+  },
+  "legal_q29": {
+    "legal_p29": 2
+  },
+  "legal_q30": {
+    "legal_p30": 2
+  },
+  "legal_q31": {
+    "legal_p31": 2
+  },
+  "legal_q32": {
+    "legal_p32": 2
+  },
+  "legal_q33": {
+    "legal_p33": 2
+  },
+  "legal_q34": {
+    "legal_p34": 2
+  },
+  "legal_q35": {
+    "legal_p35": 2
+  },
+  "legal_q36": {
+    "legal_p36": 2
+  },
+  "legal_q37": {
+    "legal_p37": 2
+  },
+  "legal_q38": {
+    "legal_p38": 2
+  },
+  "legal_q39": {
+    "legal_p39": 2
+  },
+  "legal_q40": {
+    "legal_p40": 2
+  },
+  "legal_q41": {
+    "legal_p41": 2
+  },
+  "legal_q42": {
+    "legal_p42": 2
+  },
+  "legal_q43": {
+    "legal_p43": 2
+  },
+  "legal_q44": {
+    "legal_p44": 2
+  },
+  "legal_q45": {
+    "legal_p45": 2
+  },
+  "legal_q46": {
+    "legal_p46": 2
+  },
+  "legal_q47": {
+    "legal_p7": 2
+  },
+  "legal_q48": {
+    "legal_p47": 2
+  },
+  "legal_q49": {
+    "legal_p48": 2
+  },
+  "legal_q50": {
+    "legal_p49": 2
+  },
+  "legal_q51": {
+    "legal_p50": 2
+  },
+  "legal_q52": {
+    "legal_p51": 2
+  },
+  "legal_q53": {
+    "legal_p52": 2
+  },
+  "legal_q54": {
+    "legal_p53": 2
+  },
+  "legal_q55": {
+    "legal_p54": 2
+  },
+  "legal_q56": {
+    "legal_p4": 2
+  },
+  "legal_q57": {
+    "legal_p55": 2
+  },
+  "legal_q58": {
+    "legal_p10": 2
+  },
+  "legal_q59": {
+    "legal_p56": 2
+  },
+  "legal_q60": {
+    "legal_p57": 2
+  },
+  "legal_q61": {
+    "legal_p58": 2
+  },
+  "legal_q62": {
+    "legal_p59": 2
+  },
+  "legal_q63": {
+    "legal_p60": 2
+  },
+  "legal_q64": {
+    "legal_p61": 2
+  },
+  "legal_q65": {
+    "legal_p62": 2
+  },
+  "legal_q66": {
+    "legal_p63": 2
+  },
+  "legal_q67": {
+    "legal_p64": 2
+  },
+  "legal_q68": {
+    "legal_p65": 2
+  },
+  "legal_q69": {
+    "legal_p66": 2
+  },
+  "legal_q70": {
+    "legal_p67": 2
+  },
+  "legal_q71": {
+    "legal_p60": 2
+  },
+  "legal_q72": {
+    "legal_p68": 2
+  },
+  "legal_q73": {
+    "legal_p69": 2
+  },
+  "legal_q74": {
+    "legal_p70": 2
+  },
+  "legal_q75": {
+    "legal_p71": 2
+  },
+  "legal_q76": {
+    "legal_p72": 2
+  },
+  "legal_q77": {
+    "legal_p18": 2
+  },
+  "legal_q78": {
+    "legal_p1": 2
+  },
+  "legal_q79": {
+    "legal_p73": 2
+  },
+  "legal_q80": {
+    "legal_p51": 2
+  },
+  "legal_q81": {
+    "legal_p74": 2
+  },
+  "legal_q82": {
+    "legal_p75": 2
+  },
+  "legal_q83": {
+    "legal_p76": 2
+  },
+  "legal_q84": {
+    "legal_p77": 2
+  },
+  "legal_q85": {
+    "legal_p78": 2
+  },
+  "legal_q86": {
+    "legal_p79": 2
+  },
+  "legal_q87": {
+    "legal_p80": 2
+  },
+  "legal_q88": {
+    "legal_p81": 2
+  },
+  "legal_q89": {
+    "legal_p74": 2
+  },
+  "legal_q90": {
+    "legal_p82": 2
+  },
+  "legal_q91": {
+    "legal_p83": 2
+  },
+  "legal_q92": {
+    "legal_p84": 2
+  },
+  "legal_q93": {
+    "legal_p85": 2
+  },
+  "legal_q94": {
+    "legal_p86": 2
+  },
+  "legal_q95": {
+    "legal_p87": 2
+  },
+  "legal_q96": {
+    "legal_p88": 2
+  },
+  "legal_q97": {
+    "legal_p89": 2
+  },
+  "legal_q98": {
+    "legal_p90": 2
+  },
+  "legal_q99": {
+    "legal_p91": 2
+  },
+  "legal_q100": {
+    "legal_p92": 2
+  },
+  "legal_q101": {
+    "legal_p93": 2
+  },
+  "legal_q102": {
+    "legal_p94": 2
+  },
+  "legal_q103": {
+    "legal_p95": 2
+  },
+  "legal_q104": {
+    "legal_p96": 2
+  },
+  "legal_q105": {
+    "legal_p18": 2
+  },
+  "legal_q106": {
+    "legal_p97": 2
+  },
+  "legal_q107": {
+    "legal_p98": 2
+  },
+  "legal_q108": {
+    "legal_p99": 2
+  },
+  "legal_q109": {
+    "legal_p100": 2
+  },
+  "legal_q110": {
+    "legal_p81": 2
+  },
+  "legal_q111": {
+    "legal_p101": 2
+  },
+  "legal_q112": {
+    "legal_p12": 2
+  },
+  "legal_q113": {
+    "legal_p95": 2
+  },
+  "legal_q114": {
+    "legal_p64": 2
+  },
+  "legal_q115": {
+    "legal_p76": 2
+  },
+  "legal_q116": {
+    "legal_p21": 2
+  },
+  "legal_q117": {
+    "legal_p102": 2
+  },
+  "legal_q118": {
+    "legal_p80": 2
+  },
+  "legal_q119": {
+    "legal_p103": 2
+  },
+  "legal_q120": {
+    "legal_p104": 2
+  },
+  "legal_q121": {
+    "legal_p105": 2
+  },
+  "legal_q122": {
+    "legal_p106": 2
+  },
+  "legal_q123": {
+    "legal_p102": 2
+  },
+  "legal_q124": {
+    "legal_p107": 2
+  },
+  "legal_q125": {
+    "legal_p13": 2
+  },
+  "legal_q126": {
+    "legal_p9": 2
+  },
+  "legal_q127": {
+    "legal_p108": 2
+  },
+  "legal_q128": {
+    "legal_p34": 2
+  },
+  "legal_q129": {
+    "legal_p109": 2
+  },
+  "legal_q130": {
+    "legal_p110": 2
+  },
+  "legal_q131": {
+    "legal_p30": 2
+  },
+  "legal_q132": {
+    "legal_p111": 2
+  },
+  "legal_q133": {
+    "legal_p112": 2
+  },
+  "legal_q134": {
+    "legal_p113": 2
+  },
+  "legal_q135": {
+    "legal_p114": 2
+  },
+  "legal_q136": {
+    "legal_p115": 2
+  },
+  "legal_q137": {
+    "legal_p116": 2
+  },
+  "legal_q138": {
+    "legal_p117": 2
+  },
+  "legal_q139": {
+    "legal_p118": 2
+  },
+  "legal_q140": {
+    "legal_p119": 2
+  },
+  "legal_q141": {
+    "legal_p120": 2
+  },
+  "legal_q142": {
+    "legal_p118": 2
+  },
+  "legal_q143": {
+    "legal_p121": 2
+  },
+  "legal_q144": {
+    "legal_p120": 2
+  },
+  "legal_q145": {
+    "legal_p122": 2
+  },
+  "legal_q146": {
+    "legal_p76": 2
+  },
+  "legal_q147": {
+    "legal_p123": 2
+  },
+  "legal_q148": {
+    "legal_p124": 2
+  },
+  "legal_q149": {
+    "legal_p125": 2
+  },
+  "legal_q150": {
+    "legal_p126": 2
+  },
+  "legal_q151": {
+    "legal_p127": 2
+  },
+  "legal_q152": {
+    "legal_p128": 2
+  },
+  "legal_q153": {
+    "legal_p129": 2
+  },
+  "legal_q154": {
+    "legal_p62": 2
+  },
+  "legal_q155": {
+    "legal_p130": 2
+  },
+  "legal_q156": {
+    "legal_p131": 2
+  },
+  "legal_q157": {
+    "legal_p132": 2
+  },
+  "legal_q158": {
+    "legal_p133": 2
+  },
+  "legal_q159": {
+    "legal_p105": 2
+  },
+  "legal_q160": {
+    "legal_p134": 2
+  },
+  "legal_q161": {
+    "legal_p59": 2
+  },
+  "legal_q162": {
+    "legal_p135": 2
+  },
+  "legal_q163": {
+    "legal_p136": 2
+  },
+  "legal_q164": {
+    "legal_p137": 2
+  },
+  "legal_q165": {
+    "legal_p138": 2
+  },
+  "legal_q166": {
+    "legal_p139": 2
+  },
+  "legal_q167": {
+    "legal_p140": 2
+  },
+  "legal_q168": {
+    "legal_p141": 2
+  },
+  "legal_q169": {
+    "legal_p142": 2
+  },
+  "legal_q170": {
+    "legal_p143": 2
+  },
+  "legal_q171": {
+    "legal_p144": 2
+  },
+  "legal_q172": {
+    "legal_p145": 2
+  },
+  "legal_q173": {
+    "legal_p146": 2
+  },
+  "legal_q174": {
+    "legal_p119": 2
+  },
+  "legal_q175": {
+    "legal_p23": 2
+  },
+  "legal_q176": {
+    "legal_p147": 2
+  },
+  "legal_q177": {
+    "legal_p148": 2
+  },
+  "legal_q178": {
+    "legal_p137": 2
+  },
+  "legal_q179": {
+    "legal_p149": 2
+  },
+  "legal_q180": {
+    "legal_p70": 2
+  },
+  "legal_q181": {
+    "legal_p150": 2
+  },
+  "legal_q182": {
+    "legal_p83": 2
+  },
+  "legal_q183": {
+    "legal_p151": 2
+  },
+  "legal_q184": {
+    "legal_p152": 2
+  },
+  "legal_q185": {
+    "legal_p64": 2
+  },
+  "legal_q186": {
+    "legal_p153": 2
+  },
+  "legal_q187": {
+    "legal_p72": 2
+  },
+  "legal_q188": {
+    "legal_p154": 2
+  },
+  "legal_q189": {
+    "legal_p155": 2
+  },
+  "legal_q190": {
+    "legal_p61": 2
+  },
+  "legal_q191": {
+    "legal_p156": 2
+  },
+  "legal_q192": {
+    "legal_p157": 2
+  },
+  "legal_q193": {
+    "legal_p158": 2
+  },
+  "legal_q194": {
+    "legal_p159": 2
+  },
+  "legal_q195": {
+    "legal_p160": 2
+  },
+  "legal_q196": {
+    "legal_p161": 2
+  },
+  "legal_q197": {
+    "legal_p162": 2
+  },
+  "legal_q198": {
+    "legal_p163": 2
+  },
+  "legal_q199": {
+    "legal_p164": 2
+  },
+  "legal_q200": {
+    "legal_p27": 2
+  },
+  "legal_q201": {
+    "legal_p165": 2
+  },
+  "legal_q202": {
+    "legal_p166": 2
+  },
+  "legal_q203": {
+    "legal_p46": 2
+  },
+  "legal_q204": {
+    "legal_p167": 2
+  },
+  "legal_q205": {
+    "legal_p50": 2
+  },
+  "legal_q206": {
+    "legal_p136": 2
+  },
+  "legal_q207": {
+    "legal_p168": 2
+  },
+  "legal_q208": {
+    "legal_p169": 2
+  },
+  "legal_q209": {
+    "legal_p74": 2
+  },
+  "legal_q210": {
+    "legal_p170": 2
+  },
+  "legal_q211": {
+    "legal_p171": 2
+  },
+  "legal_q212": {
+    "legal_p172": 2
+  },
+  "legal_q213": {
+    "legal_p173": 2
+  },
+  "legal_q214": {
+    "legal_p174": 2
+  },
+  "legal_q215": {
+    "legal_p175": 2
+  },
+  "legal_q216": {
+    "legal_p161": 2
+  },
+  "legal_q217": {
+    "legal_p58": 2
+  },
+  "legal_q218": {
+    "legal_p129": 2
+  },
+  "legal_q219": {
+    "legal_p85": 2
+  },
+  "legal_q220": {
+    "legal_p176": 2
+  },
+  "legal_q221": {
+    "legal_p124": 2
+  },
+  "legal_q222": {
+    "legal_p68": 2
+  },
+  "legal_q223": {
+    "legal_p116": 2
+  },
+  "legal_q224": {
+    "legal_p35": 2
+  },
+  "legal_q225": {
+    "legal_p96": 2
+  },
+  "legal_q226": {
+    "legal_p177": 2
+  },
+  "legal_q227": {
+    "legal_p40": 2
+  },
+  "legal_q228": {
+    "legal_p79": 2
+  },
+  "legal_q229": {
+    "legal_p178": 2
+  },
+  "legal_q230": {
+    "legal_p179": 2
+  },
+  "legal_q231": {
+    "legal_p180": 2
+  },
+  "legal_q232": {
+    "legal_p98": 2
+  },
+  "legal_q233": {
+    "legal_p181": 2
+  },
+  "legal_q234": {
+    "legal_p44": 2
+  },
+  "legal_q235": {
+    "legal_p139": 2
+  },
+  "legal_q236": {
+    "legal_p182": 2
+  },
+  "legal_q237": {
+    "legal_p135": 2
+  },
+  "legal_q238": {
+    "legal_p183": 2
+  },
+  "legal_q239": {
+    "legal_p184": 2
+  },
+  "legal_q240": {
+    "legal_p185": 2
+  },
+  "legal_q241": {
+    "legal_p186": 2
+  },
+  "legal_q242": {
+    "legal_p187": 2
+  },
+  "legal_q243": {
+    "legal_p188": 2
+  },
+  "legal_q244": {
+    "legal_p110": 2
+  },
+  "legal_q245": {
+    "legal_p189": 2
+  },
+  "legal_q246": {
+    "legal_p182": 2
+  },
+  "legal_q247": {
+    "legal_p178": 2
+  },
+  "legal_q248": {
+    "legal_p190": 2
+  },
+  "legal_q249": {
+    "legal_p142": 2
+  },
+  "legal_q250": {
+    "legal_p191": 2
+  },
+  "legal_q251": {
+    "legal_p157": 2
+  },
+  "legal_q252": {
+    "legal_p192": 2
+  },
+  "legal_q253": {
+    "legal_p86": 2
+  },
+  "legal_q254": {
+    "legal_p82": 2
+  },
+  "legal_q255": {
+    "legal_p159": 2
+  },
+  "legal_q256": {
+    "legal_p17": 2
+  },
+  "legal_q257": {
+    "legal_p193": 2
+  },
+  "legal_q258": {
+    "legal_p166": 2
+  },
+  "legal_q259": {
+    "legal_p0": 2
+  },
+  "legal_q260": {
+    "legal_p194": 2
+  },
+  "legal_q261": {
+    "legal_p195": 2
+  },
+  "legal_q262": {
+    "legal_p196": 2
+  },
+  "legal_q263": {
+    "legal_p187": 2
+  },
+  "legal_q264": {
+    "legal_p197": 2
+  },
+  "legal_q265": {
+    "legal_p33": 2
+  },
+  "legal_q266": {
+    "legal_p198": 2
+  },
+  "legal_q267": {
+    "legal_p162": 2
+  },
+  "legal_q268": {
+    "legal_p199": 2
+  },
+  "legal_q269": {
+    "legal_p23": 2
+  },
+  "legal_q270": {
+    "legal_p33": 2
+  },
+  "legal_q271": {
+    "legal_p200": 2
+  },
+  "legal_q272": {
+    "legal_p10": 2
+  },
+  "legal_q273": {
+    "legal_p201": 2
+  },
+  "legal_q274": {
+    "legal_p202": 2
+  },
+  "legal_q275": {
+    "legal_p203": 2
+  },
+  "legal_q276": {
+    "legal_p204": 2
+  },
+  "legal_q277": {
+    "legal_p205": 2
+  },
+  "legal_q278": {
+    "legal_p99": 2
+  },
+  "legal_q279": {
+    "legal_p120": 2
+  },
+  "legal_q280": {
+    "legal_p168": 2
+  },
+  "legal_q281": {
+    "legal_p206": 2
+  },
+  "legal_q282": {
+    "legal_p207": 2
+  },
+  "legal_q283": {
+    "legal_p208": 2
+  },
+  "legal_q284": {
+    "legal_p209": 2
+  },
+  "legal_q285": {
+    "legal_p135": 2
+  },
+  "legal_q286": {
+    "legal_p210": 2
+  },
+  "legal_q287": {
+    "legal_p41": 2
+  },
+  "legal_q288": {
+    "legal_p173": 2
+  },
+  "legal_q289": {
+    "legal_p211": 2
+  },
+  "legal_q290": {
+    "legal_p146": 2
+  },
+  "legal_q291": {
+    "legal_p177": 2
+  },
+  "legal_q292": {
+    "legal_p174": 2
+  },
+  "legal_q293": {
+    "legal_p212": 2
+  },
+  "legal_q294": {
+    "legal_p213": 2
+  },
+  "legal_q295": {
+    "legal_p137": 2
+  },
+  "legal_q296": {
+    "legal_p4": 2
+  },
+  "legal_q297": {
+    "legal_p107": 2
+  },
+  "legal_q298": {
+    "legal_p214": 2
+  },
+  "legal_q299": {
+    "legal_p116": 2
+  },
+  "legal_q300": {
+    "legal_p176": 2
+  },
+  "legal_q301": {
+    "legal_p124": 2
+  },
+  "legal_q302": {
+    "legal_p215": 2
+  },
+  "legal_q303": {
+    "legal_p148": 2
+  },
+  "legal_q304": {
+    "legal_p112": 2
+  },
+  "legal_q305": {
+    "legal_p216": 2
+  },
+  "legal_q306": {
+    "legal_p217": 2
+  },
+  "legal_q307": {
+    "legal_p169": 2
+  },
+  "legal_q308": {
+    "legal_p126": 2
+  },
+  "legal_q309": {
+    "legal_p218": 2
+  },
+  "legal_q310": {
+    "legal_p219": 2
+  },
+  "legal_q311": {
+    "legal_p145": 2
+  },
+  "legal_q312": {
+    "legal_p220": 2
+  },
+  "legal_q313": {
+    "legal_p221": 2
+  },
+  "legal_q314": {
+    "legal_p90": 2
+  },
+  "legal_q315": {
+    "legal_p222": 2
+  },
+  "legal_q316": {
+    "legal_p26": 2
+  },
+  "legal_q317": {
+    "legal_p223": 2
+  },
+  "legal_q318": {
+    "legal_p94": 2
+  },
+  "legal_q319": {
+    "legal_p125": 2
+  },
+  "legal_q320": {
+    "legal_p204": 2
+  },
+  "legal_q321": {
+    "legal_p224": 2
+  },
+  "legal_q322": {
+    "legal_p225": 2
+  },
+  "legal_q323": {
+    "legal_p184": 2
+  },
+  "legal_q324": {
+    "legal_p226": 2
+  },
+  "legal_q325": {
+    "legal_p133": 2
+  },
+  "legal_q326": {
+    "legal_p227": 2
+  },
+  "legal_q327": {
+    "legal_p228": 2
+  },
+  "legal_q328": {
+    "legal_p229": 2
+  },
+  "legal_q329": {
+    "legal_p230": 2
+  },
+  "legal_q330": {
+    "legal_p88": 2
+  },
+  "legal_q331": {
+    "legal_p34": 2
+  },
+  "legal_q332": {
+    "legal_p212": 2
+  },
+  "legal_q333": {
+    "legal_p98": 2
+  },
+  "legal_q334": {
+    "legal_p231": 2
+  },
+  "legal_q335": {
+    "legal_p229": 2
+  },
+  "legal_q336": {
+    "legal_p232": 2
+  },
+  "legal_q337": {
+    "legal_p106": 2
+  },
+  "legal_q338": {
+    "legal_p189": 2
+  },
+  "legal_q339": {
+    "legal_p109": 2
+  },
+  "legal_q340": {
+    "legal_p233": 2
+  },
+  "legal_q341": {
+    "legal_p234": 2
+  },
+  "legal_q342": {
+    "legal_p235": 2
+  },
+  "legal_q343": {
+    "legal_p236": 2
+  },
+  "legal_q344": {
+    "legal_p237": 2
+  },
+  "legal_q345": {
+    "legal_p238": 2
+  },
+  "legal_q346": {
+    "legal_p239": 2
+  },
+  "legal_q347": {
+    "legal_p17": 2
+  },
+  "legal_q348": {
+    "legal_p237": 2
+  },
+  "legal_q349": {
+    "legal_p240": 2
+  },
+  "legal_q350": {
+    "legal_p241": 2
+  },
+  "legal_q351": {
+    "legal_p242": 2
+  },
+  "legal_q352": {
+    "legal_p192": 2
+  },
+  "legal_q353": {
+    "legal_p243": 2
+  },
+  "legal_q354": {
+    "legal_p16": 2
+  },
+  "legal_q355": {
+    "legal_p1": 2
+  },
+  "legal_q356": {
+    "legal_p115": 2
+  },
+  "legal_q357": {
+    "legal_p128": 2
+  },
+  "legal_q358": {
+    "legal_p244": 2
+  },
+  "legal_q359": {
+    "legal_p163": 2
+  },
+  "legal_q360": {
+    "legal_p14": 2
+  },
+  "legal_q361": {
+    "legal_p5": 2
+  },
+  "legal_q362": {
+    "legal_p245": 2
+  },
+  "legal_q363": {
+    "legal_p6": 2
+  },
+  "legal_q364": {
+    "legal_p246": 2
+  },
+  "legal_q365": {
+    "legal_p234": 2
+  },
+  "legal_q366": {
+    "legal_p247": 2
+  },
+  "legal_q367": {
+    "legal_p141": 2
+  },
+  "legal_q368": {
+    "legal_p248": 2
+  },
+  "legal_q369": {
+    "legal_p226": 2
+  },
+  "legal_q370": {
+    "legal_p249": 2
+  },
+  "legal_q371": {
+    "legal_p49": 2
+  },
+  "legal_q372": {
+    "legal_p94": 2
+  },
+  "legal_q373": {
+    "legal_p250": 2
+  },
+  "legal_q374": {
+    "legal_p36": 2
+  },
+  "legal_q375": {
+    "legal_p203": 2
+  },
+  "legal_q376": {
+    "legal_p81": 2
+  },
+  "legal_q377": {
+    "legal_p247": 2
+  },
+  "legal_q378": {
+    "legal_p251": 2
+  },
+  "legal_q379": {
+    "legal_p194": 2
+  },
+  "legal_q380": {
+    "legal_p25": 2
+  },
+  "legal_q381": {
+    "legal_p252": 2
+  },
+  "legal_q382": {
+    "legal_p225": 2
+  },
+  "legal_q383": {
+    "legal_p253": 2
+  },
+  "legal_q384": {
+    "legal_p254": 2
+  },
+  "legal_q385": {
+    "legal_p208": 2
+  },
+  "legal_q386": {
+    "legal_p162": 2
+  },
+  "legal_q387": {
+    "legal_p192": 2
+  },
+  "legal_q388": {
+    "legal_p227": 2
+  },
+  "legal_q389": {
+    "legal_p255": 2
+  },
+  "legal_q390": {
+    "legal_p256": 2
+  },
+  "legal_q391": {
+    "legal_p236": 2
+  },
+  "legal_q392": {
+    "legal_p93": 2
+  },
+  "legal_q393": {
+    "legal_p154": 2
+  },
+  "legal_q394": {
+    "legal_p257": 2
+  },
+  "legal_q395": {
+    "legal_p181": 2
+  },
+  "legal_q396": {
+    "legal_p105": 2
+  },
+  "legal_q397": {
+    "legal_p258": 2
+  },
+  "legal_q398": {
+    "legal_p259": 2
+  },
+  "legal_q399": {
+    "legal_p206": 2
+  },
+  "legal_q400": {
+    "legal_p260": 2
+  },
+  "legal_q401": {
+    "legal_p261": 2
+  },
+  "legal_q402": {
+    "legal_p262": 2
+  },
+  "legal_q403": {
+    "legal_p72": 2
+  },
+  "legal_q404": {
+    "legal_p238": 2
+  },
+  "legal_q405": {
+    "legal_p263": 2
+  },
+  "legal_q406": {
+    "legal_p200": 2
+  },
+  "legal_q407": {
+    "legal_p264": 2
+  },
+  "legal_q408": {
+    "legal_p25": 2
+  },
+  "legal_q409": {
+    "legal_p167": 2
+  },
+  "legal_q410": {
+    "legal_p252": 2
+  },
+  "legal_q411": {
+    "legal_p117": 2
+  },
+  "legal_q412": {
+    "legal_p152": 2
+  },
+  "legal_q413": {
+    "legal_p265": 2
+  },
+  "legal_q414": {
+    "legal_p130": 2
+  },
+  "legal_q415": {
+    "legal_p266": 2
+  },
+  "legal_q416": {
+    "legal_p155": 2
+  },
+  "legal_q417": {
+    "legal_p209": 2
+  },
+  "legal_q418": {
+    "legal_p253": 2
+  },
+  "legal_q419": {
+    "legal_p122": 2
+  },
+  "legal_q420": {
+    "legal_p205": 2
+  },
+  "legal_q421": {
+    "legal_p267": 2
+  },
+  "legal_q422": {
+    "legal_p170": 2
+  },
+  "legal_q423": {
+    "legal_p268": 2
+  },
+  "legal_q424": {
+    "legal_p269": 2
+  },
+  "legal_q425": {
+    "legal_p244": 2
+  },
+  "legal_q426": {
+    "legal_p28": 2
+  },
+  "legal_q427": {
+    "legal_p111": 2
+  },
+  "legal_q428": {
+    "legal_p67": 2
+  },
+  "legal_q429": {
+    "legal_p89": 2
+  },
+  "legal_q430": {
+    "legal_p228": 2
+  },
+  "legal_q431": {
+    "legal_p147": 2
+  },
+  "legal_q432": {
+    "legal_p270": 2
+  },
+  "legal_q433": {
+    "legal_p75": 2
+  },
+  "legal_q434": {
+    "legal_p271": 2
+  },
+  "legal_q435": {
+    "legal_p209": 2
+  },
+  "legal_q436": {
+    "legal_p54": 2
+  },
+  "legal_q437": {
+    "legal_p68": 2
+  },
+  "legal_q438": {
+    "legal_p212": 2
+  },
+  "legal_q439": {
+    "legal_p190": 2
+  },
+  "legal_q440": {
+    "legal_p272": 2
+  },
+  "legal_q441": {
+    "legal_p56": 2
+  },
+  "legal_q442": {
+    "legal_p2": 2
+  },
+  "legal_q443": {
+    "legal_p252": 2
+  },
+  "legal_q444": {
+    "legal_p71": 2
+  },
+  "legal_q445": {
+    "legal_p273": 2
+  },
+  "legal_q446": {
+    "legal_p136": 2
+  },
+  "legal_q447": {
+    "legal_p251": 2
+  },
+  "legal_q448": {
+    "legal_p274": 2
+  },
+  "legal_q449": {
+    "legal_p13": 2
+  },
+  "legal_q450": {
+    "legal_p156": 2
+  },
+  "legal_q451": {
+    "legal_p275": 2
+  },
+  "legal_q452": {
+    "legal_p223": 2
+  },
+  "legal_q453": {
+    "legal_p93": 2
+  },
+  "legal_q454": {
+    "legal_p73": 2
+  },
+  "legal_q455": {
+    "legal_p143": 2
+  },
+  "legal_q456": {
+    "legal_p254": 2
+  },
+  "legal_q457": {
+    "legal_p216": 2
+  },
+  "legal_q458": {
+    "legal_p43": 2
+  },
+  "legal_q459": {
+    "legal_p276": 2
+  },
+  "legal_q460": {
+    "legal_p175": 2
+  },
+  "legal_q461": {
+    "legal_p39": 2
+  },
+  "legal_q462": {
+    "legal_p277": 2
+  },
+  "legal_q463": {
+    "legal_p78": 2
+  },
+  "legal_q464": {
+    "legal_p102": 2
+  },
+  "legal_q465": {
+    "legal_p278": 2
+  },
+  "legal_q466": {
+    "legal_p87": 2
+  },
+  "legal_q467": {
+    "legal_p206": 2
+  },
+  "legal_q468": {
+    "legal_p279": 2
+  },
+  "legal_q469": {
+    "legal_p19": 2
+  },
+  "legal_q470": {
+    "legal_p280": 2
+  },
+  "legal_q471": {
+    "legal_p123": 2
+  },
+  "legal_q472": {
+    "legal_p281": 2
+  },
+  "legal_q473": {
+    "legal_p165": 2
+  },
+  "legal_q474": {
+    "legal_p219": 2
+  },
+  "legal_q475": {
+    "legal_p265": 2
+  },
+  "legal_q476": {
+    "legal_p113": 2
+  },
+  "legal_q477": {
+    "legal_p282": 2
+  },
+  "legal_q478": {
+    "legal_p249": 2
+  },
+  "legal_q479": {
+    "legal_p277": 2
+  },
+  "legal_q480": {
+    "legal_p47": 2
+  },
+  "legal_q481": {
+    "legal_p203": 2
+  },
+  "legal_q482": {
+    "legal_p134": 2
+  },
+  "legal_q483": {
+    "legal_p230": 2
+  },
+  "legal_q484": {
+    "legal_p283": 2
+  },
+  "legal_q485": {
+    "legal_p55": 2
+  },
+  "legal_q486": {
+    "legal_p150": 2
+  },
+  "legal_q487": {
+    "legal_p151": 2
+  },
+  "legal_q488": {
+    "legal_p284": 2
+  },
+  "legal_q489": {
+    "legal_p160": 2
+  },
+  "legal_q490": {
+    "legal_p285": 2
+  },
+  "legal_q491": {
+    "legal_p213": 2
+  },
+  "legal_q492": {
+    "legal_p286": 2
+  },
+  "legal_q493": {
+    "legal_p285": 2
+  },
+  "legal_q494": {
+    "legal_p277": 2
+  },
+  "legal_q495": {
+    "legal_p219": 2
+  },
+  "legal_q496": {
+    "legal_p174": 2
+  },
+  "legal_q497": {
+    "legal_p90": 2
+  },
+  "legal_q498": {
+    "legal_p140": 2
+  },
+  "legal_q499": {
+    "legal_p142": 2
+  },
+  "legal_q500": {
+    "legal_p198": 2
+  },
+  "legal_q501": {
+    "legal_p240": 2
+  },
+  "legal_q502": {
+    "legal_p97": 2
+  },
+  "legal_q503": {
+    "legal_p178": 2
+  },
+  "legal_q504": {
+    "legal_p155": 2
+  },
+  "legal_q505": {
+    "legal_p253": 2
+  },
+  "legal_q506": {
+    "legal_p169": 2
+  },
+  "legal_q507": {
+    "legal_p9": 2
+  },
+  "legal_q508": {
+    "legal_p83": 2
+  },
+  "legal_q509": {
+    "legal_p63": 2
+  },
+  "legal_q510": {
+    "legal_p284": 2
+  },
+  "legal_q511": {
+    "legal_p287": 2
+  },
+  "legal_q512": {
+    "legal_p48": 2
+  },
+  "legal_q513": {
+    "legal_p288": 2
+  },
+  "legal_q514": {
+    "legal_p282": 2
+  },
+  "legal_q515": {
+    "legal_p289": 2
+  },
+  "legal_q516": {
+    "legal_p290": 2
+  },
+  "legal_q517": {
+    "legal_p257": 2
+  },
+  "legal_q518": {
+    "legal_p262": 2
+  },
+  "legal_q519": {
+    "legal_p291": 2
+  },
+  "legal_q520": {
+    "legal_p261": 2
+  },
+  "legal_q521": {
+    "legal_p292": 2
+  },
+  "legal_q522": {
+    "legal_p200": 2
+  },
+  "legal_q523": {
+    "legal_p233": 2
+  },
+  "legal_q524": {
+    "legal_p293": 2
+  },
+  "legal_q525": {
+    "legal_p207": 2
+  },
+  "legal_q526": {
+    "legal_p6": 2
+  },
+  "legal_q527": {
+    "legal_p294": 2
+  },
+  "legal_q528": {
+    "legal_p31": 2
+  },
+  "legal_q529": {
+    "legal_p132": 2
+  },
+  "legal_q530": {
+    "legal_p104": 2
+  },
+  "legal_q531": {
+    "legal_p88": 2
+  },
+  "legal_q532": {
+    "legal_p154": 2
+  },
+  "legal_q533": {
+    "legal_p58": 2
+  },
+  "legal_q534": {
+    "legal_p224": 2
+  },
+  "legal_q535": {
+    "legal_p32": 2
+  },
+  "legal_q536": {
+    "legal_p57": 2
+  },
+  "legal_q537": {
+    "legal_p149": 2
+  },
+  "legal_q538": {
+    "legal_p195": 2
+  },
+  "legal_q539": {
+    "legal_p20": 2
+  },
+  "legal_q540": {
+    "legal_p113": 2
+  },
+  "legal_q541": {
+    "legal_p295": 2
+  },
+  "legal_q542": {
+    "legal_p186": 2
+  },
+  "legal_q543": {
+    "legal_p295": 2
+  },
+  "legal_q544": {
+    "legal_p22": 2
+  },
+  "legal_q545": {
+    "legal_p28": 2
+  },
+  "legal_q546": {
+    "legal_p296": 2
+  },
+  "legal_q547": {
+    "legal_p144": 2
+  },
+  "legal_q548": {
+    "legal_p82": 2
+  },
+  "legal_q549": {
+    "legal_p121": 2
+  },
+  "legal_q550": {
+    "legal_p110": 2
+  },
+  "legal_q551": {
+    "legal_p197": 2
+  },
+  "legal_q552": {
+    "legal_p218": 2
+  },
+  "legal_q553": {
+    "legal_p225": 2
+  },
+  "legal_q554": {
+    "legal_p168": 2
+  },
+  "legal_q555": {
+    "legal_p204": 2
+  },
+  "legal_q556": {
+    "legal_p231": 2
+  },
+  "legal_q557": {
+    "legal_p271": 2
+  },
+  "legal_q558": {
+    "legal_p246": 2
+  },
+  "legal_q559": {
+    "legal_p180": 2
+  },
+  "legal_q560": {
+    "legal_p297": 2
+  },
+  "legal_q561": {
+    "legal_p195": 2
+  },
+  "legal_q562": {
+    "legal_p54": 2
+  },
+  "legal_q563": {
+    "legal_p199": 2
+  },
+  "legal_q564": {
+    "legal_p236": 2
+  },
+  "legal_q565": {
+    "legal_p69": 2
+  },
+  "legal_q566": {
+    "legal_p298": 2
+  },
+  "legal_q567": {
+    "legal_p278": 2
+  },
+  "legal_q568": {
+    "legal_p299": 2
+  },
+  "legal_q569": {
+    "legal_p179": 2
+  },
+  "legal_q570": {
+    "legal_p220": 2
+  },
+  "legal_q571": {
+    "legal_p300": 2
+  },
+  "legal_q572": {
+    "legal_p298": 2
+  },
+  "legal_q573": {
+    "legal_p138": 2
+  },
+  "legal_q574": {
+    "legal_p215": 2
+  },
+  "legal_q575": {
+    "legal_p250": 2
+  },
+  "legal_q576": {
+    "legal_p211": 2
+  },
+  "legal_q577": {
+    "legal_p280": 2
+  },
+  "legal_q578": {
+    "legal_p288": 2
+  },
+  "legal_q579": {
+    "legal_p284": 2
+  },
+  "legal_q580": {
+    "legal_p267": 2
+  },
+  "legal_q581": {
+    "legal_p16": 2
+  },
+  "legal_q582": {
+    "legal_p290": 2
+  },
+  "legal_q583": {
+    "legal_p301": 2
+  },
+  "legal_q584": {
+    "legal_p241": 2
+  },
+  "legal_q585": {
+    "legal_p160": 2
+  },
+  "legal_q586": {
+    "legal_p127": 2
+  },
+  "legal_q587": {
+    "legal_p222": 2
+  },
+  "legal_q588": {
+    "legal_p148": 2
+  },
+  "legal_q589": {
+    "legal_p69": 2
+  },
+  "legal_q590": {
+    "legal_p245": 2
+  },
+  "legal_q591": {
+    "legal_p188": 2
+  },
+  "legal_q592": {
+    "legal_p60": 2
+  },
+  "legal_q593": {
+    "legal_p217": 2
+  },
+  "legal_q594": {
+    "legal_p109": 2
+  },
+  "legal_q595": {
+    "legal_p41": 2
+  },
+  "legal_q596": {
+    "legal_p255": 2
+  },
+  "legal_q597": {
+    "legal_p89": 2
+  },
+  "legal_q598": {
+    "legal_p27": 2
+  },
+  "legal_q599": {
+    "legal_p104": 2
+  },
+  "legal_q600": {
+    "legal_p294": 2
+  },
+  "legal_q601": {
+    "legal_p264": 2
+  },
+  "legal_q602": {
+    "legal_p302": 2
+  },
+  "legal_q603": {
+    "legal_p207": 2
+  },
+  "legal_q604": {
+    "legal_p230": 2
+  },
+  "legal_q605": {
+    "legal_p185": 2
+  },
+  "legal_q606": {
+    "legal_p164": 2
+  },
+  "legal_q607": {
+    "legal_p303": 2
+  },
+  "legal_q608": {
+    "legal_p170": 2
+  },
+  "legal_q609": {
+    "legal_p201": 2
+  },
+  "legal_q610": {
+    "legal_p48": 2
+  },
+  "legal_q611": {
+    "legal_p266": 2
+  },
+  "legal_q612": {
+    "legal_p279": 2
+  },
+  "legal_q613": {
+    "legal_p221": 2
+  },
+  "legal_q614": {
+    "legal_p273": 2
+  },
+  "legal_q615": {
+    "legal_p304": 2
+  },
+  "legal_q616": {
+    "legal_p235": 2
+  },
+  "legal_q617": {
+    "legal_p205": 2
+  },
+  "legal_q618": {
+    "legal_p260": 2
+  }
+}

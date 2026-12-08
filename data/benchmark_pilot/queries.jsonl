@@ -1,0 +1,5 @@
+{"qid": "q1", "query": "پاکستان کا دارالحکومت کون سا شہر ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "q2", "query": "پاکستان کا قومی کھیل کیا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "q3", "query": "علامہ اقبال کہاں پیدا ہوئے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "q4", "query": "پاکستان کا سب سے لمبا دریا کون سا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "q5", "query": "پاکستان کا سب سے بڑا شہر کون سا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}

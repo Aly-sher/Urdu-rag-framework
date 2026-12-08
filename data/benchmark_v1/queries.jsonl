@@ -1,0 +1,619 @@
+{"qid": "legal_q0", "query": "کیا قومی اسمبلی منظور شدہ مصارف کی توثیق شدہ جدول پر بحث یا رائے شماری کر سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q1", "query": "اگر کسی امیدوار کو پہلی رائے شماری میں اکثریت حاصل نہ ہو تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q2", "query": "کیا مملکت عورتوں اور بچوں کے لیے خاص قوانین بنا سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q3", "query": "ہر سال صوبائی اسمبلی کے سامنے بجٹ پیش کرنے کی ذمہ داری کس کی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q4", "query": "قومی اسمبلی میں خواتین کے لیے مخصوص نشستیں کیسے مختص کی جاتی ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q5", "query": "ریاست اسلامی تعلیمات کے مطابق زندگی کے مفہوم کو فروغ دینے کا کیا منصوبہ رکھتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q6", "query": "یوم آغاز سے وفاقی حکومت اور صوبائی حکومتوں کے حقوق، ذمہ داریاں اور وجوب کیسے متاثر ہوتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q7", "query": "مقامی حکومتوں کے منتخب نمائندوں کو کون سی ذمہ داریاں منتقل کی جائیں گی؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q8", "query": "کیا پاکستانی شہری ملک کے کسی بھی حصے میں رہ سکتے ہیں اور سفر کر سکتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q9", "query": "اسلام آباد کیپیٹل ٹیریٹری کے لئے ہائی کورٹ کا صدر مقام کہاں ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q10", "query": "اگر قومی اسمبلی کا اسپیکر اپنے فرائض انجام دینے سے قاصر ہو تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q11", "query": "کیا صوبائی اسمبلی منظور شدہ خرچ کی توثیق شدہ جدول پر بحث یا رائے شماری کر سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q12", "query": "مملکت دیگر مسلم ممالک کے ساتھ کیا کرنے کا ارادہ رکھتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q13", "query": "صوبے کو دیے گئے قرضوں پر شرائط کون عائد کر سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q14", "query": "دستور کے تحت کسی شخص کو حلف کس زبان میں لینا چاہیے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q15", "query": "کیا پارلیمنٹ کے اراکین عدالت عظمی یا عدالت عالیہ کے ججوں کے اپنے فرائض کی انجام دہی کے دوران کیے گئے اقدامات پر بحث کر سکتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q16", "query": "پاکستان کے چیف جسٹس کا تقرر کون کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q17", "query": "کیا وفاقی حکومت صوبائی حکومت کی نشر کردہ مواد پر شرائط عائد کر سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q18", "query": "کیا دستور کے آغاز سے پہلے اس سے متعلق قواعد بنانے یا احکام صادر کرنے ممکن ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q19", "query": "قومی اقتصادی کونسل کا سربراہ کون ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q20", "query": "وفاقی مجموعی فنڈ پر واجب الادا مشاہرہ کس کو ملتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q21", "query": "کیا کوئی استثنی ہے کہ کوئی عدالت یا ٹربیونل عدالت کے دائرہ اختیار میں معاملات پر اختیار استعمال نہیں کر سکتا؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q22", "query": "وفاقی مجموعی فنڈ اور وفاق کے سرکاری حساب کے انتظام کو کون منضبط کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q23", "query": "اگر قومی اسمبلی اپنی مدت پوری کر لے تو عام انتخابات کب کرائے جائیں گے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q24", "query": "بلدیاتی اداروں میں کسے خصوصی نمائندگی دی جائے گی؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q25", "query": "محاسب اعلی کو اپنی ذمہ داریاں شروع کرنے سے پہلے کیا کرنا ہوگا؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q26", "query": "اگر قومی اسمبلی کے اجلاس کے دوران کل رکنیت کے ایک چوتھائی سے کم ارکان حاضر ہوں تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q27", "query": "قومی اسمبلی میں بیٹھنے یا ووٹ دینے کے لیے کسی شخص کے لیے کیا ضروری ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q28", "query": "اگر کسی ایوان میں ارسال کردہ بل نوے دن کے اندر منظور نہ ہو تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q29", "query": "ریاست کی استحصال کے بارے میں کیا ذمہ داری ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q30", "query": "پاکستان میں وفاق کا چیف ایگزیکٹو کون ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q31", "query": "کیا پاکستان میں لوگ اپنے مذہبی عقائد کی پیروی اور ان کی تبلیغ کر سکتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q32", "query": "اگر ریاست جموں و کشمیر کے عوام پاکستان میں شامل ہونے کا انتخاب کریں تو پاکستان اور جموں و کشمیر کے درمیان تعلقات کیسے متعین ہوں گے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q33", "query": "ریاست اپنے عوام کے معیار زندگی کو بہتر بنانے کا ارادہ کیسے رکھتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q34", "query": "اگر کوئی شخص ایک سے زیادہ نشستوں پر منتخب ہو جائے تو اسے کیا کرنا چاہیے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q35", "query": "اگر کمیشن کے اراکین کی تقرری اٹھارہویں ترمیم کے مطابق نہ ہو تو کیا ہوگا؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q36", "query": "عدالت عظمی کو مقدمات میں انصاف کو یقینی بنانے کے لیے کیا اختیار حاصل ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q37", "query": "بچوں کو مفت اور لازمی تعلیم فراہم کرنے کی ذمہ داری کس پر ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q38", "query": "کیا پاکستان کی نچلی عدالتیں سپریم کورٹ کے فیصلوں کی پابند ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q39", "query": "اگر صوبائی اسمبلی کی اکثریت سے عدم اعتماد کا ووٹ منظور ہو جائے تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q40", "query": "وزیر اعلی کے مشورے پر صوبائی اسمبلی کو تحلیل کرنے کا اختیار کس کے پاس ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q41", "query": "کیا کسی عدالت کو وزیر اعلی یا کابینہ کی طرف سے گورنر کو دیئے گئے مشورے کی تفتیش کرنے کی اجازت ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q42", "query": "عدالتی طریقہ کار کے قواعد بنانے کا اختیار کس کے پاس ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q43", "query": "کیا پاکستان میں غلامی کی اجازت ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q44", "query": "سینیٹ کے چیئرمین یا ڈپٹی چیئرمین کی میعاد کتنی ہوتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q45", "query": "اگر چیف جسٹس پاکستان دستیاب نہ ہوں تو پہلا صدر کس کے سامنے حلف اٹھا سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q46", "query": "کیا صدر اپنے عہدے سے مستعفی ہو سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q47", "query": "پاکستان میں مقامی حکومتوں کے انتخابات کا انعقاد کون کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q48", "query": "پاکستان میں صوبائی وزراء کا تقرر کون کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q49", "query": "صدر پاکستان میں ہنگامی حالت کا اعلان کن حالات میں کر سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q50", "query": "اضافی جج کتنی مدت کے لیے مقرر کیا جا سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q51", "query": "کیا پاکستان کے شہری انجمنیں یا یونینیں بنا سکتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q52", "query": "اگر کوئی رکن ایوان کی اجازت کے بغیر مسلسل چالیس دن تک غیر حاضر رہے تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q53", "query": "پاکستان میں دستور میں ترمیم کا اختیار کس کے پاس ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q54", "query": "قومی اسمبلی کتنے عرصے تک برقرار رہتی ہے قبل اس کے کہ اسے توڑ دیا جائے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q55", "query": "اگر پانی کی فراہمی متاثر ہو تو شکایت کون کر سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q56", "query": "پاکستان میں ووٹ دینے کا اہل کون ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q57", "query": "پاکستان میں صوبے کے انتظامی اختیارات کون استعمال کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q58", "query": "نئے منتخب شدہ اسپیکر یا ڈپٹی اسپیکر کو عہدہ سنبھالنے سے پہلے کیا کرنا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q59", "query": "کیا کسی قانون کی منسوخی جاری قانونی کارروائیوں یا تحقیقات پر اثر انداز ہوتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q60", "query": "وفاقی عاملانہ اختیار کن علاقوں پر حاوی ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q61", "query": "پاکستان میں چیف الیکشن کمشنر کا تقرر کون کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q62", "query": "کیا پاکستان میں مقامی اتھارٹیز کو 'مملکت' کا حصہ سمجھا جا سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q63", "query": "کیا عدالت عالیہ کسی زیر حراست شخص کو اپنے سامنے پیش کرنے کا حکم جاری کر سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q64", "query": "الیکشن کمیشن کا رکن کس کے سامنے حلف اٹھاتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q65", "query": "وفاقی حکومت کی کل عاملانہ کارروائیاں کس کے نام سے کی جاتی ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q66", "query": "صوبائی مجموعی فنڈ پر قرض سے متعلق کون سے اخراجات واجب الادا ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q67", "query": "کسی شخص کو امتناعی نظر بندی کے قوانین کے تحت تین ماہ سے زیادہ مدت کے لیے کن حالات میں نظر بند کیا جا سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q68", "query": "کیا صوبائی اسمبلی کے اراکین عدالت عظمی یا عدالت عالیہ کے جج کے فرائض کی انجام دہی کے دوران ان کے اقدامات پر بحث کر سکتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q69", "query": "پاکستان میں عدالت عظمی کی معاونت کون کرے گا؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q70", "query": "عدالت عظمی یا عدالت عالیہ کا کوئی جج اپنے عہدے سے کیسے مستعفی ہو سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q71", "query": "کیا عدالت عالیہ کسی سرکاری عہدے پر فائز شخص کو اس کے قانونی اختیار کو ظاہر کرنے کا حکم دے سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q72", "query": "کیا حاصل شدہ جائیداد کے معاوضہ کی رقم کو عدالت میں چیلنج کیا جا سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q73", "query": "مجلس شوری (پارلیمنٹ) کی رکنیت کے لیے اہل ہونے کے لیے ایک کردار کی ضرورت کیا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q74", "query": "جب کسی عدالت عالیہ کا چیف جسٹس دستیاب نہ ہو تو قائم مقام چیف جسٹس کو کون مقرر کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q75", "query": "کیا پارلیمنٹ کے ہر ایوان کا اپنا سیکرٹریٹ ہو سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q76", "query": "وفاقی یا صوبائی حکومت کی طرف سے اراضی کے انتقال کو کیسے منضبط کیا جاتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q77", "query": "کیا صدر یا وزیر اعظم یوم آغاز سے پہلے اپنا عہدہ سنبھال سکتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q78", "query": "کیا پاکستان میں وزیراعظم متعدد میعادوں کے لیے خدمات انجام دے سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q79", "query": "اگر اسپیکر یا ڈپٹی اسپیکر کا عہدہ خالی ہو جائے تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q80", "query": "پارلیمنٹ کا رکن اپنی پوزیشن سے کیسے مستعفی ہو سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q81", "query": "سینیٹ کے پہلے اور دوسرے گروہوں کے ارکان کی میعاد عہدہ کیا تھی؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q82", "query": "گورنر آرڈیننس کب جاری کر سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q83", "query": "پانچ جولائی 1977ء اور اس تاریخ کے درمیان وضع کردہ قوانین کا کیا ہوتا ہے جس پر یہ آرٹیکل نافذ العمل ہو؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q84", "query": "کیا پاکستان کے ایک صوبے کی عدالتی کارروائیاں دوسرے صوبوں میں تسلیم کی جاتی ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q85", "query": "اگر صوبائی اسمبلی کی طرف سے کوئی مخصوص قانون نہیں بنایا گیا تو صوبائی مجموعی فنڈ اور عوامی حساب کا انتظام کون منضبط کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q86", "query": "عدالت عظمی حکومتوں کے درمیان تنازعات میں اپنے ابتدائی اختیار سماعت کے استعمال میں کس قسم کے فیصلے صادر کرتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q87", "query": "صوبائی حکومت اسمبلی ٹوٹ جانے کی صورت میں زیادہ سے زیادہ کتنی مدت کے لیے خرچ کی منظوری دے سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q88", "query": "صوبائی فنڈز سے متعلق مالی اقدامات کو صوبائی اسمبلی میں پیش کرنے کے لیے کس کی رضامندی ضروری ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q89", "query": "سینیٹ کے ارکان کو گروہوں میں کیسے تقسیم کیا گیا؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q90", "query": "عدالت عظمی کے اجلاسوں میں شرکت کے دوران جج بوقت خاص کو کیا اختیارات حاصل ہوتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q91", "query": "کیا عدالت حدود قوانین کے بارے میں فوجداری عدالتوں کے فیصلوں کا جائزہ لے سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q92", "query": "عدالت عظمی کے طریقہ کار کے رہنما اصول کون وضع کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q93", "query": "کیا قومی اسمبلی وفاقی مجموعی فنڈ سے واجب الادا مصارف پر رائے شماری کر سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q94", "query": "صدر مشکلات کے ازالہ یا دستور کو مؤثر طور پر عمل میں لانے کے لئے مخصوص مدت کے ختم ہونے سے پہلے کیا کر سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q95", "query": "کیا کوئی ایسی شرط ہے جس کے تحت عدالت عالیہ کا فیصلہ ماتحت عدالتوں پر واجب التعمیل نہ ہو؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q96", "query": "اگر پارلیمنٹ کا کوئی رکن کسی بڑے قرضے یا یوٹیلٹی بلوں کی ادائیگی میں ناکام ہو جائے تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q97", "query": "کیا کسی صوبے کی حدود میں تبدیلی کرنے والی آئینی ترمیم کو کسی اضافی منظوری کے بغیر صدر کو پیش کیا جا سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q98", "query": "کسی جج کے بھتے اور مراعات کا کیا ہوتا ہے جب اس کا تبادلہ کسی دوسری عدالت عالیہ میں کیا جاتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q99", "query": "دستاویز کے مطابق مسلح افواج کے ہر رکن کو کیا کرنا چاہیے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q100", "query": "دئے گئے متن کے مطابق دستور کا مستقل حصہ کیا بنایا گیا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q101", "query": "ایسے قانون کا کیا ہوتا ہے جو اس باب میں دیے گئے حقوق کے متناقض ہو؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q102", "query": "کیا پارلیمنٹ کے ذریعہ مخصوص مدت کے دوران بنائے گئے قوانین کو عدالت میں چیلنج کیا جا سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q103", "query": "کیا پارلیمنٹ صوبائی اسمبلیوں کی منظوری سے ایسے معاملات پر قانون سازی کر سکتی ہے جو وفاقی قانون سازی کی فہرست میں شامل نہیں ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q104", "query": "عدالت عالیہ اسلام آباد کے چیف جسٹس کو حلف کون دلواتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q105", "query": "پاکستان کا دستور کب نافذ العمل ہوا؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q106", "query": "کیا کسی جرم کے ارتکاب کے وقت مقررہ سزا سے زیادہ سخت سزا دی جا سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q107", "query": "نگران وزیر اعظم یا نگران وزیر اعلی کے تقرر تک کون اپنے عہدے پر فائز رہتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q108", "query": "کیا صدر کی دی گئی ہدایت مصرحہ تاریخ سے پہلے قانون کے عملدرآمد پر اثر انداز ہوتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q109", "query": "ملک میں عورتوں کی شمولیت کے حوالے سے کیا اقدامات کیے جائیں گے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q110", "query": "کس قسم کی دفعات کسی بل کو مالی بل تصور کرتی ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q111", "query": "کیا اس حصہ کے تحت جاری ہونے والا اعلان تبدیل یا منسوخ کیا جا سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q112", "query": "ریاست بین الاقوامی تنازعات کو کس طرح حل کرنے کا ارادہ رکھتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q113", "query": "کیا صوبائی اسمبلی پارلیمنٹ کے بنائے ہوئے قانون کو اس صوبے کے لیے تبدیل یا منسوخ کر سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q114", "query": "پاکستان میں کسی شخص کو گرفتار ہونے پر کیا حقوق حاصل ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q115", "query": "آرٹیکل میں محولہ قوانین میں ترمیم کرنے کا اختیار کس کے پاس ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q116", "query": "کیا سپریم کورٹ اس آرٹیکل میں مذکور عدالت کے دائرہ اختیار میں آنے والے مقدمات کو سن سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q117", "query": "کون عدالت سے درخواست کر سکتا ہے کہ وہ یہ جائزہ لے کہ کوئی قانون اسلامی احکام کے خلاف ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q118", "query": "کیا صوبائی حکومت خرچ کی منظوری دے سکتی ہے اگر صوبائی اسمبلی کا اجلاس نہ ہو؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q119", "query": "کیا گروپوں کو فوجی قوتوں کی طرح کام کرنے کی اجازت ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q120", "query": "سینیٹ کی خواتین ارکان کیسے منتخب ہوتی ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q121", "query": "کسی ایک ایوان یا دونوں ایوانوں کا اجلاس طلب کرنے کا اختیار کس کے پاس ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q122", "query": "کیا کوئی ایسی صورت حال ہے جس میں تجارت پر پابندی لگانے والا صوبائی قانون جائز ہو سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q123", "query": "اگر عدالت فیصلہ کرے کہ کوئی قانون اسلامی احکام کے منافی ہے تو عدالت کو کیا کرنا چاہیے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q124", "query": "عوامی اہمیت کے قانونی معاملے پر عدالت عظمی سے رائے کون طلب کر سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q125", "query": "اگر کسی صوبے کے ذمے وفاقی حکومت کا کوئی بقایا قرضہ ہو تو اسے نیا قرضہ حاصل کرنے کے لیے کیا کرنا ہوگا؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q126", "query": "کیا عدالتیں عالیہ اپنے صدر مقام کے علاوہ کہیں اور سرکٹ عدالتیں منعقد کر سکتی ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q127", "query": "پاکستان کی پارلیمنٹ کے دو اجزاء کون سے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q128", "query": "کیا کوئی شخص بیک وقت قومی اسمبلی اور صوبائی اسمبلی کا رکن ہوسکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q129", "query": "وفاقی شرعی عدالت کے فیصلے کے تحت کن حالات میں سپریم کورٹ میں اپیل کی جا سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q130", "query": "وفاقی شرعی عدالت میں کتنے جج ہو سکتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q131", "query": "وزیراعظم دستور کے تحت اپنے کارہائے منصبی کیسے بجا لا سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q132", "query": "کیا بینک دولت پاکستان پر اثر انداز ہونے والا مالی بل پارلیمنٹ میں بغیر کسی منظوری کے پیش کیا جا سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q133", "query": "کیا پاکستان میں پریس کو غیر محدود آزادی حاصل ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q134", "query": "عدالت عظمی یا کسی عدالت عالیہ کے سلسلے میں 'چیف جسٹس' کی تعریف میں کون شامل ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q135", "query": "کیا پاکستان میں شہریوں کو عوامی معاملات کی معلومات تک رسائی کا حق حاصل ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q136", "query": "یوم آغاز سے قبل نامکمل یا غیر محاسبہ شدہ حسابات کے بارے میں محاسب اعلی کے کیا اختیارات ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q137", "query": "کیا صدر یا گورنر کے خلاف ان کے عہدے کی میعاد کے دوران فوجداری مقدمات قائم کئے جا سکتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q138", "query": "کیا صوبائی اسمبلی اپنے صوبے کے لیے قوانین بنا سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q139", "query": "صوبے کے پبلک سروس کمیشن کے چیئرمین کے تقرر کی ذمہ داری کس پر ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q140", "query": "وفاقی حکومت کے قرض کے لیے کس چیز کو ضمانت کے طور پر فراہم کرنا ضروری ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q141", "query": "کیا آرڈیننس کی ابتدائی مدت سے زیادہ توسیع کی جا سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q142", "query": "وفاق کے پبلک سروس کمیشن کے چیئرمین کا تقرر کون کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q143", "query": "کونسل کتنی بار اجلاس کرنے کی پابند ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q144", "query": "آرڈیننس کتنے عرصے تک نافذ رہتا ہے قبل اس کے کہ اسے منسوخ کیا جائے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q145", "query": "کیا ہنگامی حالت کے اعلان کے تحت بنائے گئے قوانین کو عدالت میں بعض حقوق سے عدم مطابقت کی بناء پر چیلنج کیا جا سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q146", "query": "کیا آرٹیکل میں مذکور اختیارات کے تحت کی گئی کارروائیوں کے لئے حکام یا افراد کے خلاف کوئی قانونی کارروائی کی جا سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q147", "query": "کیا دستور میں مقرر کردہ مدت کی خلاف ورزی کسی عمل کو کالعدم بناتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q148", "query": "کمشنر اور اراکین کی مدت کتنی ہوتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q149", "query": "کیا قومی اسمبلی مکمل بجٹ عمل کی تکمیل سے پہلے فنڈز کی منظوری دے سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q150", "query": "الیکشن کمیشن کے افسران اور عملہ کے تقرر کے قواعد بنانے کی ذمہ داری کس پر ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q151", "query": "مالیاتی کمیٹی کے ارکان کون ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q152", "query": "سپریم کورٹ کے افسران اور ملازمین کے تقرر کے قواعد کی منظوری کون دیتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q153", "query": "اگر کسی صوبے کو وفاق کی طرف سے تفویض کردہ اختیارات اور فرائض کی وجہ سے زائد اخراجات کا سامنا کرنا پڑے تو کیا ہوگا؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q154", "query": "کیا صدر کے نام سے جاری کردہ کسی حکم یا دستاویز کے جواز کو عدالت میں چیلنج کیا جا سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q155", "query": "صدر اور گورنرز کو ہر سال حکمت عملی کے اصولوں کے بارے میں کیا کرنا چاہیے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q156", "query": "ایک منتخب شدہ شخص کب ایوان کی سرگرمیوں میں حصہ لینا شروع کر سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q157", "query": "کیا پارلیمنٹ اور صوبائی اسمبلیاں فوجداری قانون اور ضابطہ کے بارے میں قوانین بنا سکتی ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q158", "query": "کسی شخص کو گورنر مقرر کرنے کے لیے کیا اہلیت درکار ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q159", "query": "قومی اسمبلی کے ایک اجلاس کی آخری نشست اور اگلے اجلاس کی پہلی نشست کے درمیان زیادہ سے زیادہ کتنے دن کا وقفہ ہو سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q160", "query": "اگر کسی مالی سال کے دوران کسی خدمت پر مختص کردہ رقم سے زائد رقم خرچ ہو جائے تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q161", "query": "اس سیاق و سباق میں 'مملکت' کی تعریف میں کون کون سی ادارے شامل ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q162", "query": "صوبائی اسمبلی میں عام نشستیں کیسے پر کی جاتی ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q163", "query": "پاکستان کے صدر کے انتخاب کے لیے کیا شرائط ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q164", "query": "ہنگامی حالت کے دوران بنیادی حقوق کے نفاذ کے لیے کسی عدالت سے رجوع کرنے کے حق کا کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q165", "query": "ایسے قانونی مقدمات کا کیا ہوتا ہے جو وفاق کی ذمہ داری تھے لیکن دستور کے تحت اب کسی صوبے کی ذمہ داری بن گئے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q166", "query": "صوبے کے لیے ایڈووکیٹ جنرل کو کون مقرر کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q167", "query": "نئے قوانین مقننہ کے ذریعہ بنائے جانے سے پہلے موجودہ قواعد و احکام کا کیا ہوگا؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q168", "query": "پاکستان میں کسی شخص کو عدالت عظمی کا جج مقرر کرنے کے لئے کیا شرائط ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q169", "query": "اگر کوئی رکن الیکشن کمیشن کے فیصلے سے ناراض ہو جو اس کے انحراف کی توثیق کرتا ہے تو وہ کیا کر سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q170", "query": "قومی اسمبلی کے تحلیل ہونے پر وفاقی حکومت کتنے عرصے کے لیے خرچ کی منظوری دے سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q171", "query": "وفاق اور صوبوں کے حسابات رکھنے کے اصول اور شکل مقرر کرنے کا ذمہ دار کون ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q172", "query": "اگر اٹھارویں ترمیم ایکٹ، 2010 کے نفاذ میں کوئی مسئلہ پیش آئے تو کیا کرنا چاہیے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q173", "query": "مارشل لاء اٹھانے کا اعلان کب جاری کیا گیا؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q174", "query": "وفاقی حکومت کی طرف سے قرض لینے کا اختیار کس کے پاس ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q175", "query": "کیا نگران کابینہ کے اراکین اگلے انتخابات میں حصہ لے سکتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q176", "query": "کیا پاکستان کا صدر کوئی اور ملازمت کر سکتا ہے جو خدمات کے بدلے معاوضہ دیتی ہو؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q177", "query": "جب صدر اعلان جاری کرتا ہے تو صوبائی اسمبلی کے اختیارات کا کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q178", "query": "ہنگامی حالت کی مدت کے دوران صادر کردہ فرامین کی منظوری کیسے دی جاتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q179", "query": "کیا نئے قوانین قرآن پاک اور سنت کے اصولوں کے منافی ہو سکتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q180", "query": "کیا عدالت عظمی کے جج کو عدالت عالیہ کے قائم مقام چیف جسٹس کے طور پر مقرر کیا جا سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q181", "query": "وفاقی حکومت کے وصول شدہ محاصل اور قرضوں کا کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q182", "query": "کیا عدالت کو بریت کو سزا میں تبدیل کرنے کی اجازت ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q183", "query": "کیا پارلیمنٹ کے اراکین ضابطہ کار کو منضبط کرنے یا نظم برقرار رکھنے کے اپنے اقدامات کے لئے عدالت کے دائرہ اختیار کے تابع ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q184", "query": "پاکستان میں کسی شخص کو عدالت عالیہ کا جج مقرر کرنے کے لیے کیا شرائط ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q185", "query": "گرفتار شدہ شخص کو کتنی جلدی مجسٹریٹ کے سامنے پیش کرنا ضروری ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q186", "query": "صوبائی حکومت کے ماتحت افسران یا مجاز حکام کو کار منصبی تفویض کرنے کی سفارش کون کر سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q187", "query": "وفاقی یا صوبائی حکومت کی جانب سے کئے گئے معاہدات پر دستخط کرنے کا ذمہ دار کون ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q188", "query": "سپریم کورٹ میں اپیل درج کرنے کے لیے نفس الامر نزاع کی کم از کم مالیت کیا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q189", "query": "پاکستان میں اسلامی کونسل کا ایک اہم کردار کیا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q190", "query": "کمشنر اپنے عہدے کا حلف کس کے سامنے اٹھاتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q191", "query": "دستور واحد اور جمع کے الفاظ کو کیسے سنبھالتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q192", "query": "کیا صدر مالیاتی ایمرجنسی کے دوران صوبائی ملازمین کی تنخواہوں اور بھتے جات میں کمی کر سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q193", "query": "ماتحت عدالتوں کی نگرانی کا اختیار کس کے پاس ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q194", "query": "صوبے کے حسابات سے متعلق محاسب اعلی کی رپورٹس کا کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q195", "query": "صوبے میں وزراء کی کابینہ کی قیادت کون کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q196", "query": "اگر گورنر پاکستان میں نہ ہو تو گورنر کے فرائض کون سنبھالتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q197", "query": "موجودہ قوانین کو دستور کے مطابق بنانے کے لیے تبدیلیاں کرنے کا اختیار کس کے پاس ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q198", "query": "کابینہ کی کل تعداد، بشمول وزرائے مملکت، پارلیمنٹ کے مجموعی اراکین کے کتنے فیصد سے زیادہ نہیں ہو سکتی؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q199", "query": "کیا پاکستان میں کسی بھی عدالت کے ذریعے سنگین غداری کے اعمال کو جائز قرار دیا جا سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q200", "query": "پہلی قومی اسمبلی کے ارکان کون ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q201", "query": "کیا صدر اپنی صوابدید پر قومی اسمبلی کو تحلیل کر سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q202", "query": "کیا صوبائی اسمبلی مکمل مالیاتی طریقہ کار مکمل ہونے سے پہلے فنڈز کی منظوری دے سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q203", "query": "صدر کی مدت کتنی ہوتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q204", "query": "کیا صدر یکم جولائی 1973 سے پہلے کے سالوں کے لئے منظور شدہ رقم سے زیادہ اخراجات کے لئے رقم کی واپسی کی منظوری دے سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q205", "query": "کیا پاکستان میں شہریوں کے لیے سیاسی جماعتوں میں شامل ہونے کی کوئی شرائط ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q206", "query": "پاکستان کا سربراہ کون ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q207", "query": "عدالت کے سامنے کسی کارروائی میں فریق کی نمائندگی کون کر سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q208", "query": "اسپیکر کو صدر کی برطرفی کا نوٹس موصول ہونے کے بعد کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q209", "query": "پہلی قومی اسمبلی کے وجود برقرار رہنے تک سینیٹ میں کتنے ارکان تھے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q210", "query": "عدالت عالیہ میں ججوں کی تعداد کا فیصلہ کون کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q211", "query": "کیا شہریوں کو اپنی منفرد ثقافتی روایات کو برقرار رکھنے کا حق ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q212", "query": "حکومتی معاملات پر صدر کو باخبر رکھنے کی ذمہ داری کس کی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q213", "query": "کیا کوئی شرائط ہیں جن کے تحت عدالت عظمی اپنے فیصلوں پر نظرثانی کر سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q214", "query": "دستور پچیسویں ترمیم ایکٹ، 2018 کے آغاز نفاذ پر پیرا ب اور ج میں مذکورہ علاقے جات کے ساتھ کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q215", "query": "اگر کوئی قانون حکمت عملی کے اصولوں پر عمل نہیں کرتا تو کیا اس کے جواز کو چیلنج کیا جا سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q216", "query": "اگر اسپیکر صوبائی اسمبلی بھی گورنر کے فرائض انجام دینے کے لئے دستیاب نہ ہو تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q217", "query": "چیف الیکشن کمشنر کی توثیق کے لیے پارلیمانی کمیٹی کیسے تشکیل دی جاتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q218", "query": "کیا وفاقی حکومت اپنے اختیارات کسی صوبائی حکومت کو تفویض کر سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q219", "query": "اگر قومی اسمبلی مقررہ مدت کے اندر کسی مطالبہ زر پر رائے شماری نہ کرے تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q220", "query": "محاسب اعلی کس قسم کے حسابات کی نگرانی کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q221", "query": "پہلے اڑھائی سالوں کے بعد اراکین کے ساتھ کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q222", "query": "کیا حکومت کسی کی جائیداد کو معاوضہ دیے بغیر لے سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q223", "query": "کیا صدر یا گورنر کو عہدے پر ہوتے ہوئے گرفتار یا قید کیا جا سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q224", "query": "پاکستان میں انتخابات کے لیے انتخابی فہرستیں تیار کرنے اور انہیں تازہ ترین رکھنے کی ذمہ داری کس پر ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q225", "query": "سوال: کسی عدالت عالیہ کے چیف جسٹس کو حلف کون دلواتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q226", "query": "صوبائی حکومت کو یا اس کی طرف سے وصول ہونے والی یا عدالتوں کے پاس جمع کرائی گئی رقوم کہاں جمع کی جاتی ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q227", "query": "گورنر کس شرط پر اپنی صوابدید پر صوبائی اسمبلی کو تحلیل کر سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q228", "query": "پاکستان میں مختلف حکومتوں کے درمیان تنازعات کو سنبھالنے کا اختیار کس عدالت کو حاصل ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q229", "query": "کیا عدالت عظمی کے سابق جج کو پاکستان میں کسی عدالت میں کام کرنے کی اجازت ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q230", "query": "کیا پاکستان کا اٹارنی جنرل اپنے عہدے پر فائز رہتے ہوئے نجی وکالت میں حصہ لے سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q231", "query": "آرٹیکل 152اے، 179، اور 195 کے حوالے سے دستور (سترہویں ترمیم) ایکٹ، 2003 کی اہمیت کیا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q232", "query": "اگر وزیر اعظم اور قائد حزب اختلاف نگران وزیر اعظم پر متفق نہ ہوں تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q233", "query": "کیا حکومت کسی شخص کی ملکیت میں جائیداد کی حد مقرر کر سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q234", "query": "سینیٹ نیا چیئرمین یا ڈپٹی چیئرمین کب منتخب کرتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q235", "query": "کیا ایڈووکیٹ جنرل اپنے عہدے پر فائز رہتے ہوئے نجی پیشہ وکالت میں حصہ لے سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q236", "query": "اگر صدر کا عہدہ خالی ہو جائے تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q237", "query": "صوبائی اسمبلی میں خواتین اور غیر مسلموں کے لیے مخصوص نشستیں کیسے مختص کی جاتی ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q238", "query": "پاکستان کا مقررہ مذہب کیا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q239", "query": "کیا کسی طالب علم کو کسی تعلیمی ادارے میں مختلف مذہب کی مذہبی سرگرمیوں میں حصہ لینے پر مجبور کیا جا سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q240", "query": "اگر کسی خدمت کے لیے منظور شدہ بجٹ سے زیادہ رقم خرچ ہو جائے تو صوبائی حکومت کو کیا کرنا چاہیے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q241", "query": "کونسل کو لوگوں کو حاضر کرنے یا دستاویزات پیش کرنے کے حوالے سے کیا اختیار حاصل ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q242", "query": "کیا قائم مقام عہدے دار کو اگلے شخص کا پیشرو سمجھا جائے گا جو اس عہدے پر فائز ہو؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q243", "query": "پاکستان میں افراد کو قانون کے تحت اپنے سلوک کے بارے میں کیا حقوق حاصل ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q244", "query": "وفاقی شرعی عدالت کے ججوں کا تقرر کون کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q245", "query": "کیا صوبائی اسمبلی صوبائی مجموعی فنڈ سے واجب الادا مصارف پر رائے دہی کر سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q246", "query": "اگر صدر ملک سے غیر حاضر ہونے کی وجہ سے اپنے فرائض انجام دینے سے قاصر ہو تو صدر کے فرائض کون سنبھالے گا؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q247", "query": "کیا عدالت عظمی یا عدالت عالیہ کا جج کوئی ایسی ملازمت اختیار کر سکتا ہے جس سے اس کی تنخواہ میں اضافہ ہو؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q248", "query": "ریاست پسماندہ گروہوں کے تعلیمی اور معاشی مفادات کی حمایت کے لیے کیا اقدامات کرتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q249", "query": "اگر کسی سیاسی جماعت کا رکن اہم معاملات جیسے وزیر اعظم کے انتخاب میں اپنی جماعت کی ہدایت کے خلاف ووٹ دے تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q250", "query": "صدر وزیراعظم کے مشورے پر کس کو مقرر کر سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q251", "query": "اگر صدر کو یقین ہو کہ پاکستان کی مالی استحکام خطرے میں ہے تو وہ کیا کر سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q252", "query": "دستور (اٹھارویں ترمیم) ایکٹ، 2010ء سے پہلے عائد کردہ محاصل اور فیسوں کی حیثیت کیا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q253", "query": "صدر کے جاری کردہ فرمان کتنی مدت تک نافذ العمل رہتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q254", "query": "اگر عدالت عظمی کے ججوں کی تعداد میں عارضی طور پر اضافہ کرنے کی ضرورت ہو تو کس کو جج بوقت خاص کے طور پر خدمات انجام دینے کی درخواست کی جا سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q255", "query": "وفاق کے حسابات سے متعلق محاسب اعلی کی رپورٹس کس کو پیش کی جاتی ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q256", "query": "اگر وفاقی حکومت کا کسی صوبائی حکومت کو نشریاتی کار منصبی سپرد کرنے سے انکار غیر معقول ہو تو اس کا فیصلہ کون کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q257", "query": "صوبائی انتظام اور قانون سازی کی تجاویز کے بارے میں کس کو آگاہ رکھا جانا چاہیے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q258", "query": "صوبائی اسمبلی پیشگی کتنے عرصے کے لیے فنڈز کی منظوری دے سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q259", "query": "منظور شدہ مصارف کی توثیق کا ذمہ دار کون ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q260", "query": "کیا گورنر صوبائی اسمبلی کے ارکان کی حاضری کا مطالبہ کر سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q261", "query": "کیا 1985ء کی ترمیم سے قبل حکام کی طرف سے آمدنی پر محصول عائد کرنے کے حوالے سے کیے گئے اقدامات جائز سمجھے جاتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q262", "query": "کسی شخص کو کس حالت میں آزادی سے محروم کیا جا سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q263", "query": "کیا کسی عہدے پر قائم مقام شخص خود بخود پچھلے عہدے دار کا جانشین بن جاتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q264", "query": "اگر قومی اسمبلی تحلیل ہو جائے تو کیا سینیٹ میں زیر غور بل ساقط ہو جائے گا؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q265", "query": "وہ شہری جو کمزوری، بیماری یا بیروزگاری کے باعث اپنی روزی نہ کما سکتے ہوں، ان کے لیے کیا انتظامات کیے گئے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q266", "query": "قدرتی گیس اور تیل پر وفاقی حکومت کی طرف سے جمع کی گئی ایکسائز ڈیوٹی کی خالص یافت کس کو ملتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q267", "query": "اگر موجودہ قوانین کو دستور کے مطابق بنانے کے لیے کوئی تطبیق نہ کی گئی ہو تو عدالتوں کو ان قوانین کی تعبیر کیسے کرنی چاہیے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q268", "query": "قومی اسمبلی میں پیش کیے جانے سے پہلے زرعی آمدنی کی تعریف کو متاثر کرنے والے بل کی منظوری کون دیتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q269", "query": "قومی اسمبلی کی تحلیل کے بعد نگران وزیراعظم کا تقرر کون کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q270", "query": "پاکستان میں ملازم اشخاص کے لیے معاشرتی تحفظ کو یقینی بنانے کے لیے کیا اقدامات کیے جاتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q271", "query": "کیا کسی کو پاکستان کی سرکاری ملازمت میں مذہب یا جنس کی بنیاد پر نوکری سے محروم کیا جا سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q272", "query": "اسپیکر یا ڈپٹی اسپیکر کا عہدہ کیسے خالی ہو سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q273", "query": "صوبے کے عاملانہ اختیار کو کیا یقینی بنانا چاہیے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q274", "query": "ریاست اقلیتوں کے حقوق کو کیسے یقینی بناتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q275", "query": "صدر کو اپنے کارہائے منصبی کی انجام دہی میں مشورہ کون دیتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q276", "query": "کیا ملازمت پاکستان میں کسی منفعت بخش عہدے پر فائز شخص پہلی صوبائی اسمبلی کا رکن غیر معینہ مدت تک رہ سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q277", "query": "مالی بل قومی اسمبلی میں پیش ہونے کے بعد کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q278", "query": "کیا صدر بڑی بندرگاہوں یا ہوائی اڈوں پر قوانین کے اطلاق کو عارضی طور پر تبدیل کر سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q279", "query": "صدر آرڈیننس کب جاری کر سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q280", "query": "عدالت کو اپنے کارہائے منصبی کی انجام دہی کے دوران کون سے اختیارات حاصل ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q281", "query": "اس باب کی اغراض کے لیے قواعد وضع کرنے کا اختیار کس کے پاس ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q282", "query": "قومی مالیاتی کمیشن کی تشکیل کی ذمہ داری کس پر ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q283", "query": "متن کے مطابق ہر شہری کا بنیادی فرض کیا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q284", "query": "کیا عدالت یا عدالت عظمی دیگر عدالتوں میں زیر سماعت مقدمات کے لیے حکم امتناعی یا عبوری حکم جاری کر سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q285", "query": "پاکستان میں صوبائی اسمبلی کے انتخابات میں ووٹ دینے کا اہل کون ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q286", "query": "پاکستان کے ان علاقوں کے لیے جو کسی صوبے کا حصہ نہیں ہیں، احکام جاری کرنے کا اختیار کس کے پاس ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q287", "query": "کیا گورنر دیئے گئے مشورے پر دوبارہ غور کرنے کا کہہ سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q288", "query": "کیا پاکستان کی عدالت عظمی اپنے فیصلوں کا جائزہ لے سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q289", "query": "پاکستان میں کس قسم کی حکومت ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q290", "query": "ایس آر او نمبر 1278 (1) 85 کے ذریعے کیا حذف کیا گیا؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q291", "query": "صوبائی حکومت کے وصول شدہ محاصل اور قرضہ جات کا کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q292", "query": "صوبے کے زیر انتظام قبائلی علاقے جات کون سے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q293", "query": "کیا مارشل لاء کے احکام کے تحت کیے گئے اقدامات کے لیے حکام کے خلاف قانونی کارروائی کی جا سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q294", "query": "دونوں ایوانوں کے مشترکہ اجلاس کے ضابطہ کار کے قواعد بنانے کا اختیار کس کے پاس ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q295", "query": "کیا حکومت ہنگامی حالت کے دوران ایسے قوانین بنا سکتی ہے جو عام حالات میں محدود ہوں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q296", "query": "پاکستان کی قومی اسمبلی میں کتنی نشستیں ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q297", "query": "جب صدر کسی قانونی سوال کو عدالت عظمی کے پاس بھیجتا ہے تو عدالت عظمی کو کیا کرنا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q298", "query": "وفاق کے لیے محصول لگانے کا اختیار کس کے پاس ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q299", "query": "کیا کوئی ایسی صورت حال ہے جس میں صدر یا گورنر کے خلاف ان کے عہدے کی میعاد کے دوران دیوانی مقدمہ قائم کیا جا سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q300", "query": "محاسب اعلی کے فرائض اور اختیارات کو متعین کرنے کا اختیار کس کے پاس ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q301", "query": "کمشنر یا کسی رکن کے عہدہ کی خالی اسامی کیسے پر کی جاتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q302", "query": "کیا ایڈووکیٹ جنرل صوبائی اسمبلی کی بحث میں حصہ لے سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q303", "query": "صدر کی طرف سے جاری کردہ اعلان مشترکہ اجلاس کی منظوری کے بغیر کتنی مدت تک نافذ العمل رہ سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q304", "query": "کیا پاکستان میں تقریر اور اظہار خیال کی آزادی کے حق پر کوئی پابندیاں ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q305", "query": "صوبائی حکومت کی تمام عاملانہ کارروائیاں کس کے نام سے ظاہر کی جاتی ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q306", "query": "کیا عدالت کے فیصلوں کی ماتحت عدالتوں پر پابندی کے حوالے سے کوئی استثنی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q307", "query": "صدر کو ہٹانے کے عمل کو شروع کرنے کے لیے نوٹس کون دے گا؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q308", "query": "الیکشن کمیشن کے افسران اور عملہ کے تقرر کے قواعد کی منظوری دینے کا اختیار کس کے پاس ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q309", "query": "کون اسلامی کونسل سے مشورہ کے لئے سوال بھیج سکتا ہے کہ آیا کوئی مجوزہ قانون اسلامی اصولوں کے مطابق ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q310", "query": "اسلامی کونسل کے ارکان کو کون مقرر کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q311", "query": "اٹھارویں ترمیم ایکٹ، 2010 کے آغاز نفاذ کے بعد مشکلات کے ازالے کا اختیار کتنی مدت تک میسر ہوگا؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q312", "query": "کیا شہری کوئی بھی نوکری یا کاروبار منتخب کر سکتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q313", "query": "کیا 1977ء اور 2002ء کے فرامین کے تحت منعقد شدہ انتخابات دستور کے تحت متصور ہوتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q314", "query": "کیا کسی عدالت عالیہ کے جج کو کسی دوسری عدالت عالیہ کے اجلاس میں شریک ہونے کا حکم دیا جا سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q315", "query": "جب چیف جسٹس پاکستان اپنے فرائض انجام دینے سے قاصر ہو تو قائم مقام چیف جسٹس کو کون مقرر کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q316", "query": "قومی اسمبلی میں فیصلے کیسے کیے جاتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q317", "query": "کیا کمشنر یا رکن دوران عہدہ کوئی دوسرا ملازمت کر سکتا ہے جس میں خدمات کے لیے معاوضہ ملتا ہو؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q318", "query": "کچھ دستاویزات کے جواز کو کتنے عرصے تک عدالت میں زیر بحث نہیں لایا جا سکتا؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q319", "query": "قومی اسمبلی پیشگی فنڈز کی منظوری زیادہ سے زیادہ کتنے عرصے کے لیے دے سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q320", "query": "اگر پہلی صوبائی اسمبلی کا کوئی رکن پہلے اجلاس کے دن سے اکیس روز کے اندر حلف نہ اٹھائے تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q321", "query": "کیا صوبائی حکومت اپنی ذمہ داریاں وفاقی حکومت کو سونپ سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q322", "query": "پاکستان کی اعلی عدالتی کونسل کے ارکان کون ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q323", "query": "کیا کسی مذہبی فرقے کو اپنے تعلیمی اداروں میں مذہبی تعلیم دینے کی اجازت ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q324", "query": "کیا شہریوں کو ان کے مذہب یا نسل کی بنیاد پر عوامی تفریحی مقامات میں داخلے سے روکا جا سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q325", "query": "پاکستان میں ہر صوبے کے گورنر کو کون مقرر کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q326", "query": "پارلیمنٹ کے کسی بھی ایوان یا کسی کمیٹی کی کارروائی میں تقریر کرنے اور حصہ لینے کا حق کس کو حاصل ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q327", "query": "کیا عام انتخابات 2008ء کو آئین کے تحت منعقدہ تصور کیا جاتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q328", "query": "صوبے کے عاملانہ اختیار کی وسعت کا تعین کس چیز سے ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q329", "query": "کیا دیگر عدالتیں ان مقدمات کی سماعت کر سکتی ہیں جو انتظامی عدالتوں یا ٹربیونلز کے دائرہ اختیار میں آتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q330", "query": "کیا کوئی شخص جو غیر ملکی شہریت حاصل کر چکا ہو، پارلیمنٹ کا رکن بننے کا اہل ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q331", "query": "اگر کسی ایوان یا کسی صوبائی اسمبلی کا کوئی رکن کسی دوسری نشست کا امیدوار ہوجائے تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q332", "query": "کیا فرامین صدر کے تحت کسی شخص کے کیے گئے افعال مذکورہ مدت کے دوران جائز سمجھے جاتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q333", "query": "اگر کمیٹی نگران وزیر اعظم یا نگران وزیر اعلی کے بارے میں فیصلہ نہ کر سکے تو الیکشن کمیشن کا کیا کردار ہوگا؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q334", "query": "کیا سپریم کورٹ اور ہائی کورٹ کے ججوں کی ملازمت کی شرائط ایک جیسی ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q335", "query": "اگر کسی معاملے پر پارلیمنٹ اور صوبائی اسمبلی دونوں کو قوانین بنانے کا اختیار ہو تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q336", "query": "کیا پاکستان کی حکومت کو عدالت میں لے جایا جا سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q337", "query": "کیا پاکستان میں صوبے ایسے قوانین بنا سکتے ہیں جو صوبوں کے درمیان اشیاء کی نقل و حرکت کو محدود کریں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q338", "query": "مطالبہ زر پیش کرنے سے پہلے کس کی سفارش ضروری ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q339", "query": "اگر کوئی فریق عدالت کے فیصلے سے ناخوش ہو تو اسے عدالت عظمی میں اپیل کرنے کے لیے کتنا وقت ملتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q340", "query": "صوبائی اسمبلی کے اراکین کی اہلیت اور نااہلیت کے لئے آئین کے کون سے آرٹیکلز کا حوالہ دیا گیا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q341", "query": "سپریم کورٹ میں ججوں کی تعداد کیسے متعین کی جاتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q342", "query": "کیا قومی اسمبلی کے قواعد سینیٹ پر بھی لاگو ہوتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q343", "query": "کیا نئی دستور کے نفاذ سے پہلے کام کرنے والی عدالتیں اور حکام اپنا کام جاری رکھ سکتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q344", "query": "اگر کمشنر کا عہدہ خالی ہو یا کمشنر دستیاب نہ ہو تو کمشنر کے فرائض کون سنبھالتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q345", "query": "صوبائی اسمبلی پر اطلاق کرتے وقت 'وزیر اعظم' کے حوالہ جات کو کیسے سمجھا جانا چاہیے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q346", "query": "کیا وفاق یا کوئی صوبہ اپنی قانون سازی کی حدود سے باہر مقاصد کے لئے مالی امداد فراہم کر سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q347", "query": "کیا وفاقی حکومت کو صوبائی حکومت کے تعمیر کردہ ٹرانسمیٹروں پر کوئی اختیار حاصل ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q348", "query": "اگر کمشنر کسی بھی وجہ سے اپنے فرائض انجام نہیں دے سکتا تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q349", "query": "پاکستان میں وفاقی آسامیوں کے تقرر اور شرائط ملازمت کا تعین کون کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q350", "query": "کیا وفاقی قانون کے صوبائی قانون سے پہلے یا بعد میں منظور ہونے سے کوئی فرق پڑتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q351", "query": "پاکستان میں عدالت کی دی ہوئی سزا کو کم کرنے یا تبدیل کرنے کا اختیار کس کے پاس ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q352", "query": "12 اکتوبر 1999ء سے 31 دسمبر 2003ء کے درمیان بنائے گئے قوانین کا کیا ہوگا؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q353", "query": "کیا پاکستان میں شہری کسی بھی جگہ جائیداد خرید اور فروخت کر سکتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q354", "query": "اگر پارلیمانی کمیٹی چودہ دن کے اندر نامزدگی کی توثیق نہ کرے تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q355", "query": "پاکستان میں وزراء کی کابینہ کی قیادت کون کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q356", "query": "یوم آغاز سے قبل جن حسابات کا محاسبہ نہ ہوا ہو، ان کا ذمہ دار کون ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q357", "query": "عدالت عالیہ کے افسران اور ملازمین کے تقرر کے قواعد کی منظوری کون دیتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q358", "query": "پاکستان کے دفاع میں مسلح افواج کا کیا کردار ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q359", "query": "پاکستان میں وفاقی وزراء اور وزرائے مملکت کا تقرر کون کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q360", "query": "اگر کسی شخص کے لیے مخصوص شخص کے سامنے حلف اٹھانا ممکن نہ ہو تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q361", "query": "ریاست پاکستان کے مسلمانوں کو اسلامی اصولوں کے مطابق زندگی گزارنے میں مدد کے لیے کیا اقدامات کرے گی؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q362", "query": "اگر وفاق اور صوبہ اراضی کی منتقلی کی شرائط پر متفق نہ ہوں تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q363", "query": "یوم آغاز پر صوبائی ذمہ داریاں بننے والے مقاصد کے لیے استعمال ہونے والی وفاقی حکومت کی جائیداد اور اثاثوں کا کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q364", "query": "کیا کوئی قانون الیکشن کمیشن کے اختیارات کو سلب کر سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q365", "query": "پاکستان میں سپریم کورٹ کا سربراہ کون ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q366", "query": "پاکستان میں عدالت عظمی کا مرکزی مقام کہاں ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q367", "query": "پاکستان میں چیف جسٹس اور عدالت عظمی کے دوسرے ججوں کا تقرر کون کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q368", "query": "2010 میں مصالحتی کمیٹی کے ساتھ کیا ہوا؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q369", "query": "کیا عوامی مقامات پر عدم امتیاز کے اصول میں کوئی استثنی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q370", "query": "اس باب میں شق (3) کب شامل کی گئی؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q371", "query": "کن حالات میں صدر کسی عدالت عالیہ کے اضافی جج کو مقرر کر سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q372", "query": "یوم آغاز سے دو سال کے اندر احکام، کارروائیوں یا افعال کو ناجائز قرار دینے کا اختیار کس کے پاس ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q373", "query": "کیا کسی شخص پر ایک ہی جرم کے لئے ایک سے زیادہ بار مقدمہ چلایا جا سکتا ہے یا سزا دی جا سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q374", "query": "پاکستان کے مختلف علاقوں میں عدالت عظمی کے احکامات کو کیسے نافذ کیا جاتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q375", "query": "اگر صدر قومی اسمبلی تحلیل کر دے تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q376", "query": "کیا کسی بل کے مالی بل ہونے یا نہ ہونے کا حتمی فیصلہ کون کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q377", "query": "کیا عدالت عظمی اپنے مرکزی مقام کے علاوہ دیگر مقامات پر اجلاس کر سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q378", "query": "پاکستان میں مسلح افواج کی حتمی کمان اور کنٹرول کس کے پاس ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q379", "query": "کیا گورنر صوبائی اسمبلی سے خطاب کر سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q380", "query": "پاکستان کے محاسب اعلی کا تقرر کون کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q381", "query": "کیا گورنر مالی بل کو دوبارہ غور کے لیے صوبائی اسمبلی کو واپس بھیج سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q382", "query": "اگر اعلی عدالتی کونسل کا کوئی رکن بوجہ علالت کام کرنے کے قابل نہ ہو تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q383", "query": "جب اسپیکر صدر کے طور پر فرائض انجام دے رہا ہو تو اس کی تنخواہ اور مراعات کا کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q384", "query": "کیا پارلیمنٹ حکومتی اہلکاروں کو امن و امان برقرار رکھنے کے اقدامات کے لئے تحفظ فراہم کرنے کے قوانین بنا سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q385", "query": "آئین اور قانون کے حوالے سے پاکستان میں ہر شخص سے کیا تقاضا کیا جاتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q386", "query": "دستور کے نافذ ہونے کے بعد موجودہ قوانین کا کیا ہوگا؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q387", "query": "کیا جج صاحبان جنہوں نے فرمان جج صاحبان عہدہ کا حلف 2000ء کے تحت حلف اٹھایا تھا، قانونی طور پر اپنے عہدوں پر فائز تصور کیے جاتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q388", "query": "کیا وزیراعظم اور دیگر مذکورہ عہدیدار اس آرٹیکل کی بناء پر پارلیمنٹ کی کارروائی میں ووٹ دینے کے حقدار ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q389", "query": "اگر صوبائی اسمبلی برخاست ہو جائے تو صوبائی اسمبلی میں زیر غور بل کا کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q390", "query": "وفاقی حکومت کے ماتحت عہدیداروں یا ہیئت مجاز کو کارہائے منصبی تفویض کرنے کی سفارش کون کر سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q391", "query": "نئے دستور کے شروع ہونے سے پہلے پاکستان کی خدمت میں موجود لوگوں کی شرائط و ضوابط کا کیا ہوگا؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q392", "query": "کیا اس باب کی رو سے عطا کردہ حقوق معطل کیے جا سکتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q393", "query": "کیا سپریم کورٹ ہائی کورٹ کے فیصلوں کے خلاف اپیلوں کی سماعت کر سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q394", "query": "پاکستان کی قومی زبان کیا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q395", "query": "کیا حکومت کچھ کاروبار یا صنعتوں کو اپنے قبضے میں لے سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q396", "query": "ہر سال قومی اسمبلی کے کتنے اجلاس ہونے ضروری ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q397", "query": "کسی شخص کو جرم کے الزام کا سامنا کرنے پر کیا ضمانت دی جاتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q398", "query": "اس آرٹیکل کے مطابق مملکت کس کی حفاظت کی ذمہ دار ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q399", "query": "اگر کسی مقدمے میں بینچ کے ارکان کی آراء مساوی ہوں تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q400", "query": "اگر موجودہ جج اپنے فرائض انجام دینے سے قاصر ہو تو صدر کس کو عارضی طور پر عدالت عظمی کے جج کی حیثیت سے کام کرنے کے لیے مقرر کر سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q401", "query": "کیا وفاقی حکومت کی املاک پر صوبائی ٹیکس عائد ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q402", "query": "الیکشن کمیشن کے رکن کی زیادہ سے زیادہ عمر کی حد کیا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q403", "query": "کیا صدر یا گورنر عاملانہ اختیار کے استعمال میں کئے گئے معاہدات کے لئے ذاتی طور پر ذمہ دار ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q404", "query": "صوبائی اسمبلی کے سیاق و سباق میں 'صدر' سے کیا مراد ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q405", "query": "عدالت عالیہ کا جج کتنی عمر تک خدمات انجام دے سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q406", "query": "کیا پاکستان کی عوامی خدمت میں کچھ مخصوص گروہوں کے لیے مخصوص آسامیاں محفوظ کی جا سکتی ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q407", "query": "کیا گورنر کے فرائض کے معمول کے قواعد صدر کے حکم پر عمل کرتے وقت لاگو ہوتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q408", "query": "پاکستان کے محاسب اعلی کی مدت کتنی ہوتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q409", "query": "تیس جون 1974 کو ختم ہونے والے مالی سال کے لئے منظور شدہ اخراجات کے شیڈول کی تصدیق کرنے کا اختیار کس کے پاس ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q410", "query": "اگر گورنر دس دن کے اندر کسی بل کی منظوری نہ دے تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q411", "query": "پورے پاکستان کے لیے قوانین بنانے کا اختیار کس کے پاس ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q412", "query": "پاکستان میں عدالت عالیہ کے چیف جسٹس اور دوسرے ججوں کا تقرر کون کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q413", "query": "کیا پارلیمنٹ یا صوبائی اسمبلی کا موجودہ رکن اپنی نشست کھوئے بغیر گورنر بن سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q414", "query": "حکمت عملی کے اصولوں پر عمل درآمد کو یقینی بنانے کی ذمہ داری کس کی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q415", "query": "اگر پاکستان میں امن یا اقتصادی استحکام کو خطرہ ہو تو وفاقی حکومت کیا کر سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q416", "query": "اسلامی کونسل کو کسی ایوان، صوبائی اسمبلی، صدر یا گورنر سے سوال موصول ہونے کے پندرہ دن کے اندر کیا کرنا چاہیے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q417", "query": "جب نیا باب شروع ہوتا ہے تو آرٹیکل 203B کے تحت کسی بھی عدالت عالیہ میں زیر التواء مقدمات کا کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q418", "query": "کیا صدر کی تنخواہ، بھتے اور مراعات اس کی میعاد عہدے کے دوران اس کے مفاد کے منافی تبدیل کی جا سکتی ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q419", "query": "متن میں ذکر کردہ ہنگامی حالت کا اعلان کب جاری کیا گیا تھا؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q420", "query": "کیا کسی بل کے مالی بل ہونے یا نہ ہونے کا حتمی فیصلہ کون کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q421", "query": "کسی صوبے میں ایسی جائیداد جس کا کوئی جائز مالک نہ ہو، اس کی ملکیت کس کو ملے گی؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q422", "query": "بلوچستان اور سندھ کے لیے الگ عدالت عالیہ قائم کرنے کا اختیار کس کے پاس ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q423", "query": "کیا لوگ پاکستان میں بغیر ہتھیاروں کے اکٹھے ہو سکتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q424", "query": "صوبائی اسمبلی کا اجلاس طلب اور برخاست کرنے کا اختیار کس کے پاس ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q425", "query": "کیا وفاقی حکومت کی طرف سے مسلح افواج کو جاری کردہ ہدایات کے جواز کو عدالت میں چیلنج کیا جا سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q426", "query": "اگر دونوں ایوان بل کو بغیر کسی تبدیلی کے منظور کر لیں تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q427", "query": "وفاقی مجموعی فنڈ یا وفاق کے حسابات عامہ سے متعلق مالی اقدامات کے لیے کس کی منظوری درکار ہوتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q428", "query": "اگر کسی عدالت عالیہ کا جج عدالت عظمی میں تقرری قبول نہ کرے تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q429", "query": "دستور میں ترمیم کرنے والے بل کو صدر کی منظوری کے لیے پیش کرنے کے لیے کیا ضروری ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q430", "query": "پاکستان میں عام انتخابات 2008ء کب منعقد ہوئے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q431", "query": "اگر پارلیمنٹ یا صوبائی اسمبلی کا کوئی رکن صدر منتخب ہو جائے تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q432", "query": "کیا عدالت کونسل کے ذریعے جج کی برطرفی کا جائزہ لے سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q433", "query": "آرڈیننس کتنے عرصے تک نافذ رہتا ہے اگر اسے صوبائی اسمبلی کی طرف سے توسیع یا نامنظور نہ کیا جائے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q434", "query": "اس سیاق و سباق میں 'چیف جسٹس' سے کیا مراد ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q435", "query": "کیا زیر سماعت عدالت کے مقدمات کو صرف اس وجہ سے روکا جا سکتا ہے کہ ایک درخواست دی گئی ہے کہ یہ جانچا جائے کہ آیا کوئی قانون اسلامی احکام کے خلاف ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q436", "query": "پانی کی فراہمی میں مداخلت کی شکایت موصول ہونے کے بعد کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q437", "query": "کیا کوئی حالات ایسے ہیں جن میں جائیداد کو معمول کے قواعد کی پیروی کیے بغیر قبضہ میں لیا جا سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q438", "query": "کیا بیس دسمبر سن ایک ہزار نو سو اکہتر اور بیس اپریل سن ایک ہزار نو سو بہتر کے درمیان بنائے گئے قوانین عدالتی جائزے کے تابع ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q439", "query": "ریاست عوام کو انصاف کی فراہمی کیسے یقینی بناتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q440", "query": "ریاست اپنے لوگوں کے درمیان کس قسم کے تعصبات کو کم کرنے کا ارادہ رکھتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q441", "query": "منسوخ شدہ قانون کے تحت کئے گئے جرائم کی سزاؤں یا جرمانوں کا کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q442", "query": "کیا تمام شہریوں کے ساتھ قانون کے تحت یکساں سلوک کیا جاتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q443", "query": "اگر گورنر نے بل کو دوبارہ غور کے لیے واپس کر دیا ہو اور صوبائی اسمبلی اسے دوبارہ منظور کر لے تو اگلا قدم کیا ہو گا؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q444", "query": "قومی اسمبلی یا سینیٹ کے عملہ معتمدی میں بھرتی اور مقررہ اشخاص کی ملازمت کی شرائط کے بارے میں قواعد کون وضع کر سکتا ہے جب تک پارلیمنٹ اس بارے میں قانون وضع نہ کرے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q445", "query": "مشترکہ مفادات کی کونسل کے ارکان کا تقرر کون کرتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q446", "query": "پاکستان کے صدر کا انتخاب کیسے ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q447", "query": "پاکستان میں اعلی فوجی عہدیداروں کی تقرری کا اختیار کس کے پاس ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q448", "query": "کیا موجودہ محصولات نئے قانون کے شروع ہونے کے بعد بھی جمع کیے جائیں گے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q449", "query": "کیا کوئی صوبہ بغیر کسی پابندی کے قرض لے سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q450", "query": "کیا دستور میں مردوں سے متعلق الفاظ خواتین کو بھی شامل کرتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q451", "query": "قدرتی گیس کے سرچشمے سے واقع علاقے کو ترجیح کس کو ملتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q452", "query": "کیا سابق کمشنر یا رکن کو پاکستان کی ملازمت میں کوئی دوسرا منفعت بخش عہدہ سنبھالنے سے پہلے انتظار کرنا پڑتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q453", "query": "کیا بنیادی حقوق کے متناقض قوانین کالعدم ہونے کے اصول کے کوئی استثنات ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q454", "query": "صوبائی اسمبلی اسپیکر اور ڈپٹی اسپیکر کا انتخاب کب کرتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q455", "query": "کیا وفاقی حکومت خرچ کی منظوری دے سکتی ہے اگر قومی اسمبلی ٹوٹی ہوئی ہو؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q456", "query": "کیا آئین پارلیمنٹ کو امن و امان برقرار رکھنے سے متعلق اقدامات کے لئے برأت کے قوانین بنانے سے روکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q457", "query": "کیا گورنر کے نام سے وضع کیے ہوئے حکم یا دستاویز کے جواز پر عدالت میں اعتراض کیا جا سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q458", "query": "کیا پاکستان میں چودہ سال سے کم عمر کے بچے کارخانوں یا کانوں میں کام کر سکتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q459", "query": "سنگین جرائم کے لیے خصوصی عدالتوں کی فراہمی کب منسوخ کی گئی؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q460", "query": "حکمت عملی کے اصولوں کے مطابق اقدامات کو یقینی بنانے کی ذمہ داری کس کی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q461", "query": "وزیر اعلی کے خلاف عدم اعتماد کی تحریک پیش کرنے کے لیے صوبائی اسمبلی کے کتنے ارکان کی ضرورت ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q462", "query": "کیا پارلیمنٹ کے ارکان اپنی تقاریر اور ووٹوں کے لئے قانونی کارروائی سے محفوظ ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q463", "query": "صوبائی اسمبلی صوبائی مجموعی فنڈ اور عوامی حساب کے بارے میں کیا منضبط کرتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q464", "query": "اگر عدالت کسی قانون کو اسلامی احکام کے منافی قرار دے تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q465", "query": "چیف جسٹس پاکستان عہدہ سنبھالتے وقت کس کے سامنے حلف اٹھاتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q466", "query": "کیا ماتحت عدالتیں عدالت عالیہ کے فیصلوں کی پابند ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q467", "query": "عدالت کی طرف سے وضع کردہ قواعد میں ادائیگیوں کے بارے میں کیا شامل ہو سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q468", "query": "اگر صدر کسی بل یا دیگر معاملات کے بارے میں کسی ایوان سے بات کرنا چاہے تو وہ کیا کر سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q469", "query": "قومی اقتصادی کونسل کو کتنی بار اجلاس کرنا ضروری ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q470", "query": "سالانہ کیفیت نامہ بجٹ میں کون سے دو اقسام کے مصارف علیحدہ علیحدہ ظاہر کیے جانے چاہئیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q471", "query": "اگر کوئی فعل دستور کی مقرر کردہ مدت کے اندر مکمل نہ ہو تو کیا وہ غیر مؤثر ہوگا؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q472", "query": "دستور میں وقت کی مدتوں کا شمار کرنے کے لیے کون سا نظام تقویم استعمال ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q473", "query": "صدر کو کس شرط پر قومی اسمبلی تحلیل کرنے کی ضرورت ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q474", "query": "اسلامی کونسل میں کتنے ارکان ہو سکتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q475", "query": "کیا پاکستان کے کسی صوبے کا گورنر کوئی دوسری ملازمت کر سکتا ہے جو خدمات کی انجام دہی کے صلہ میں معاوضہ دیتی ہو؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q476", "query": "کسی محصول یا ڈیوٹی کے سلسلے میں 'خالص آمدنی' سے کیا مراد ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q477", "query": "کسی صوبے میں پن بجلی یا حرارتی برقی تنصیبات تعمیر کرنے کا اختیار کس کے پاس ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q478", "query": "اگر اس باب کے احکام اور دستور کے دیگر حصوں کے درمیان تضاد ہو تو کیا ہوگا؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q479", "query": "کیا کسی شخص کو پارلیمانی کمیٹی کو شہادت یا دستاویزات فراہم نہ کرنے پر سزا دی جا سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q480", "query": "ایک صوبائی وزیر اپنے عہدے سے کیسے مستعفی ہو سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q481", "query": "کیا صدر دیئے گئے مشورے پر دوبارہ غور کرنے کے لئے کہہ سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q482", "query": "وفاقی حکومت کیا کر سکتی ہے اگر کسی خدمت کے لیے مختص کردہ بجٹ مالی سال کے دوران ناکافی ہو؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q483", "query": "انتظامی عدالتیں یا ٹربیونلز کس قسم کے معاملات کو خصوصی طور پر سنبھال سکتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q484", "query": "اسلامی کونسل کے قواعد طریق کار کی منظوری کون دیتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q485", "query": "وزیر اعظم اپنے فرائض دستور کے تحت کیسے انجام دے سکتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q486", "query": "عدالت عظمی یا کسی دوسری عدالت کو وصول ہونے والی رقوم کہاں جمع کی جاتی ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q487", "query": "کیا عدالتیں پارلیمنٹ میں پیروی کیے گئے طریقہ کار پر سوال اٹھا سکتی ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q488", "query": "بل صدر کو پیش کیے جانے کے بعد کب قانون بنتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q489", "query": "اگر پہلی رائے شماری میں کوئی رکن اکثریت حاصل نہ کر سکے تو کیا ہوتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q490", "query": "کیا صوبائی اسمبلی مختلف پیشوں میں کام کرنے والے لوگوں پر محصولات عائد کر سکتی ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q491", "query": "دونوں ایوانوں کے مشترکہ اجلاس میں فیصلے کیسے کیے جاتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q492", "query": "الیکشن کمیشن کی مدد کرنے کا پابند کون ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q493", "query": "کیا صوبائی اسمبلی کی طرف سے عائد کردہ محصولات کو آمدنی پر محصولات سمجھا جاتا ہے؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q494", "query": "کیا پارلیمنٹ کے ارکان کے استحقاقات اور تحفظات ان دیگر افراد پر بھی لاگو ہوتے ہیں جو کارروائی میں حصہ لیتے ہیں؟", "split": "dev", "answerable": true, "type": "factoid"}
+{"qid": "legal_q495", "query": "اسلامی کونسل کے رکن کی مدت کار کتنی ہوتی ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q496", "query": "پاکستان میں یوم آغاز سے قبل کن علاقوں کو قبائلی علاقے جات سمجھا جاتا تھا؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q497", "query": "کیا کسی عدالت عالیہ کے جج کا اس کی رضامندی کے بغیر کسی دوسری عدالت عالیہ میں تبادلہ کیا جا سکتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q498", "query": "موجودہ قواعد و احکام میں ترمیم کرنے کا اختیار کس کے پاس ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q499", "query": "پارٹی کے سربراہ کو کسی رکن کو منحرف قرار دینے سے پہلے کیا کرنا چاہیے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q500", "query": "وفاقی حکومت کی طرف سے برقیابی بجلی کی پیداوار سے کمائے گئے اصل منافع جات کا کیا ہوتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q501", "query": "پاکستان میں صوبائی آسامیوں کے تقرر اور شرائط ملازمت کا تعین کیسے کیا جاتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q502", "query": "کیا کسی شخص کو اس عمل کے لیے سزا دی جا سکتی ہے جو اس وقت غیر قانونی نہیں تھا جب انہوں نے اسے کیا؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q503", "query": "کیا کسی سابق عدالت عالیہ کے جج کو اس کے دائرہ اختیار کے اندر کسی عدالت میں کام کرنے کی اجازت ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q504", "query": "کون اسلامی کونسل کو مشورے کے لیے یہ سوال بھیج سکتا ہے کہ آیا کوئی مجوزہ قانون اسلامی احکام کے مطابق ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q505", "query": "قانون بننے تک چیئرمین، ڈپٹی چیئرمین، وزیر اعظم اور سینیٹ کے ارکان کی تنخواہیں، بھتے اور مراعات کون متعین کرتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q506", "query": "کن حالات میں صدر کو عہدے سے ہٹایا جا سکتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q507", "query": "ہر عدالت عالیہ کے اضافی بینچوں کے مقامات کا تعین کون کرتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q508", "query": "اگر عدالت کو کسی فوجداری مقدمے کی کارروائی میں بے قاعدگیاں نظر آئیں تو وہ کیا کر سکتی ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q509", "query": "صوبائی مجموعی فنڈ پر کس کی تنخواہ واجب الادا ہوتی ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q510", "query": "اگر صدر بل کو مجلس شوری (پارلیمنٹ) کو واپس کر دے تو کیا ہوتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q511", "query": "گورنر اپنے فرائض شروع کرنے سے پہلے کس کے سامنے حلف اٹھاتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q512", "query": "ہنگامی حالت کے ختم ہونے کے بعد پارلیمنٹ کے بنائے گئے قوانین کا کیا ہوتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q513", "query": "وزیراعظم کے خلاف عدم اعتماد کا ووٹ پیش کرنے کے لیے قومی اسمبلی کے کتنے ارکان کی ضرورت ہوتی ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q514", "query": "وفاقی حکومت کو کسی صوبے میں پن بجلی کے پاور اسٹیشن تعمیر کرنے کا فیصلہ کرنے سے پہلے کیا کرنا چاہیے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q515", "query": "صدر کو اپنی ذمہ داریاں شروع کرنے سے پہلے حلف کون دلواتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q516", "query": "کیا کوئی پاکستانی شہری بغیر کسی شرط کے کسی غیر ملکی ملک سے کوئی اعزاز قبول کر سکتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q517", "query": "کیا پاکستان میں سرکاری اغراض کے لیے انگریزی زبان استعمال کی جا سکتی ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q518", "query": "الیکشن کمیشن کے ارکان کا تقرر کون کرتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q519", "query": "کیا کسی کو ایسا محصول ادا کرنے پر مجبور کیا جا سکتا ہے جو اس کے مذہب کے علاوہ کسی اور مذہب کی حمایت کرتا ہو؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q520", "query": "کیا کسی صوبائی حکومت پر اپنے صوبے سے باہر کی جانے والی کاروباری سرگرمیوں پر محصول عائد کیا جا سکتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q521", "query": "وزیراعلی کو اپنے عہدے پر برقرار رہنے کے لیے کون کہہ سکتا ہے تاوقتیکہ نیا وزیراعلی عہدہ سنبھال لے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q522", "query": "کیا پاکستان میں صوبائی حکومت عوامی خدمت کی ملازمتوں کے لیے سکونت کی شرائط مقرر کر سکتی ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q523", "query": "کیا قومی اسمبلی کے رکن بننے کے لئے وہی قواعد صوبائی اسمبلی پر بھی لاگو ہوتے ہیں؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q524", "query": "عدالت عظمی کا جج کتنی عمر تک خدمت کر سکتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q525", "query": "قومی مالیاتی کمیشن کا ایک فرض کیا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q526", "query": "یوم آغاز سے قبل صوبائی اغراض کے لیے استعمال ہونے والی جائیداد اور اثاثوں کا کیا ہوگا؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q527", "query": "اگر کوئی ایسا شخص جو کارروائی میں حصہ لینے کا حق نہیں رکھتا، ایوان کی کارروائی میں حصہ لے تو کیا ہوتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q528", "query": "کیا مذہبی گروہوں کو پاکستان میں اپنے ادارے چلانے کی اجازت ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q529", "query": "وفاقی قانون سازی کی فہرست میں شامل امور پر قوانین بنانے کا اختیار کس کے پاس ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q530", "query": "سینیٹ میں کتنے ارکان ہیں؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q531", "query": "کیا کوئی شخص جو عدالت کی طرف سے فاتر العقل قرار دیا گیا ہو، پارلیمنٹ کا رکن بن سکتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q532", "query": "کن حالات میں سپریم کورٹ میں اپیل کی جا سکتی ہے اگر ہائی کورٹ نے کسی کو سزائے موت یا عمر قید کی سزا دی ہو؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q533", "query": "چیف الیکشن کمشنر کے تقرر کے لیے کیا شرائط ہیں؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q534", "query": "صوبائی حکومت کو وفاقی حکومت کو کارہائے منصبی سپرد کرنے کے بعد کیا کرنا چاہیے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q535", "query": "ریاست جموں و کشمیر کے پاکستان کے ساتھ تعلقات کے تعین کے لیے کونسی شرط بیان کی گئی ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q536", "query": "کیا وفاق کا عاملانہ اختیار کسی صوبے کے اندرونی امور پر حاوی ہو سکتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q537", "query": "کیا قرآن پاک اور سنت کے احکام غیر مسلم شہریوں کے قوانین شخصی پر اثر انداز ہوتے ہیں؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q538", "query": "ان عدالتی فیصلوں کا کیا ہوتا ہے جو پارلیمنٹ کو مخصوص آمدنی پر ٹیکس عائد کرنے کی اجازت دینے والی دفعات کے خلاف ہوں؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q539", "query": "وفاقی مجموعی فنڈ پر واجب الادا انتظامی اخراجات میں کون کون سے مصارف شامل ہیں؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q540", "query": "زرعی آمدنی سے کیا مراد ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q541", "query": "پاکستان کے آئین کے مطابق کون کون سی عدالتیں قائم کی گئی ہیں؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q542", "query": "کونسل کی ہدایات یا احکام کیسے نافذ کیے جاتے ہیں؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q543", "query": "کیا عدلیہ کو انتظامیہ سے علیحدہ کرنے میں کوئی استثنی ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q544", "query": "وفاقی حکومت کی طرف سے وصول شدہ رقوم کی تحویل کے بارے میں آرٹیکل کیا کہتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q545", "query": "وفاقی قانون سازی کی فہرست سے متعلق بل کی ابتدا کہاں ہو سکتی ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q546", "query": "ریاست کس طرح یقینی بناتی ہے کہ مختلف علاقوں کے لوگ فوج میں شامل ہو سکیں؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q547", "query": "وفاقی اور صوبائی حکومتوں کے حسابات کا محاسبہ کون کرتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q548", "query": "چیف جسٹس پاکستان کن حالات میں عدالت عظمی کے لیے ایک عارضی جج مقرر کر سکتے ہیں؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q549", "query": "اگر وفاقی حکومت یا کوئی صوبائی حکومت کونسل کے کسی فیصلے سے غیر مطمئن ہو تو کیا ہوتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q550", "query": "وفاقی شرعی عدالت کا صدر مقام کہاں واقع ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q551", "query": "قومی اسمبلی کے ٹوٹنے پر قومی اسمبلی میں زیر غور بل کا کیا ہوتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q552", "query": "کس شرط پر کسی ایوان یا صوبائی اسمبلی کو سوال اسلامی کونسل کو بھیجنا ضروری ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q553", "query": "کیا عدالت عظمی یا کسی عدالت عالیہ کے جج کو اعلی عدالتی کونسل کی تحقیقات کے بغیر عہدے سے برطرف کیا جا سکتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q554", "query": "کیا عدالت اپنے طریقہ کار کو منضبط کر سکتی ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q555", "query": "دستور کے تحت پہلی صوبائی اسمبلی کے اراکین کون ہیں؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q556", "query": "سپریم کورٹ اور ہائی کورٹ کے ججوں کی تنخواہ اور ملازمت کی شرائط کی تفصیلات کہاں مل سکتی ہیں؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q557", "query": "اس باب کے مطابق 'قانون' کی تعریف میں کیا شامل ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q558", "query": "حلقوں کی حدبندی کا ذمہ دار کون ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q559", "query": "دستور (سترہویں ترمیم) ایکٹ، 2003 بعض آرٹیکلز کے بارے میں کیا قرار دیتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q560", "query": "کیا وزیر اعظم نئے وزیر اعظم کے منتخب ہونے کے بعد بھی عہدے پر رہ سکتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q561", "query": "وفاقی یا صوبائی قانون کے تحت قائم شدہ کارپوریشنز اور دیگر اداروں کی آمدنی پر محصول عائد کرنے کا اختیار کس کے پاس ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q562", "query": "کیا عدالت پانی کی فراہمی کے مسائل کے بارے میں کونسل کے زیر غور معاملے کو اٹھا سکتی ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q563", "query": "کیا کوئی ایسا بل جو صوبوں میں ٹیکس کی تقسیم کو تبدیل کرتا ہو، کسی پیشگی منظوری کے بغیر قومی اسمبلی میں پیش کیا جا سکتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q564", "query": "کیا نیا دستور شروع ہونے کے بعد کوئی ایسا شخص جو پارلیمنٹ یا صوبائی اسمبلی کا رکن نہ ہو، وفاقی وزیر یا وزیر اعلی ہو سکتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q565", "query": "پاکستان میں قومی اسمبلی کے رکن منتخب ہونے کے لیے کم از کم عمر کی کیا شرط ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q566", "query": "کون سی عدالتوں کو توہین عدالت کی سزا دینے کا اختیار ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q567", "query": "عدالت عظمی کے دوسرے ججوں کو حلف کون دلواتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q568", "query": "متن کے مطابق کیا منسوخ کیا گیا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q569", "query": "پاکستان کے اٹارنی جنرل کو کون مقرر کرتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q570", "query": "کیا کوئی پابندیاں ہیں کہ کون کاروبار یا تجارت چلا سکتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q571", "query": "صوبائی اسمبلی کب تک برقرار رہتی ہے اور کب توٹ جاتی ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q572", "query": "کون سے اعمال توہین عدالت سمجھے جا سکتے ہیں؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q573", "query": "اگر کوئی قانونی مقدمہ صوبے کی ذمہ داری تھا لیکن دستور کے تحت اب وفاق کی ذمہ داری بن گیا ہے تو اسے کیسے نمٹایا جائے گا؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q574", "query": "کیا ایڈووکیٹ جنرل کو صوبائی اسمبلی میں ووٹ دینے کی اجازت ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q575", "query": "کیا کسی ملزم کے لیے اپنے خلاف گواہی دینا لازمی ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q576", "query": "کیا نئی ریاستیں یا علاقے پاکستان کا حصہ بن سکتے ہیں؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q577", "query": "ہر سال قومی اسمبلی کے سامنے بجٹ پیش کرنے کی ذمہ داری کس کی ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q578", "query": "اگر قومی اسمبلی میں اکثریت سے عدم اعتماد کا ووٹ منظور ہو جائے تو کیا ہوتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q579", "query": "جب کوئی بل منظوری کے لیے صدر کو پیش کیا جائے تو صدر کے پاس کیا اختیارات ہوتے ہیں؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q580", "query": "پاکستان کی علاقائی سمندری حدود سے باہر براعظمی کنارے میں معدنیات اور دیگر قیمتی اشیاء کا مالک کون ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q581", "query": "ججوں کی تقرری کے لیے پارلیمانی کمیٹی میں سینٹ کے کتنے اراکین شامل ہیں؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q582", "query": "پاکستان میں شجاعت یا قابل تعریف خدمت کے اعتراف میں اعزازی نشانات دینے کا اختیار کس کے پاس ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q583", "query": "وزیر اعظم اور وزیر اعلی کے علاوہ دیگر عہدوں کے انتخابات کیسے منعقد کیے جاتے ہیں؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q584", "query": "اگر پاکستان میں کسی صوبائی قانون کا وفاقی قانون سے تصادم ہو جائے تو کیا ہوتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q585", "query": "کیا وزیر اعلی اپنے عہدے سے استعفی دے سکتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q586", "query": "قومی اسمبلی اور سینیٹ کے خرچ پر کون کنٹرول کرتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q587", "query": "اگر چیف جسٹس پاکستان موجود نہ ہو یا عہدہ خالی ہو تو کیا ہوتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q588", "query": "کن حالات میں صدر صوبائی حکومت کے فرائض سنبھال سکتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q589", "query": "کیا اسلامی تعلیمات سے متعلق نااہلیاں غیر مسلموں پر مجلس شوری (پارلیمنٹ) کی رکنیت کے لیے لاگو ہوتی ہیں؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q590", "query": "کیا وفاق اپنے مقاصد کے لیے کسی صوبے میں اراضی حاصل کر سکتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q591", "query": "کیا پاکستان میں کسی شخص کو ایسا کام کرنے پر مجبور کیا جا سکتا ہے جو قانونا ضروری نہ ہو؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q592", "query": "کیا پاکستان کی مسلح افواج کا کوئی رکن اس دائرہ اختیار کے تحت حکم کے لیے درخواست دے سکتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q593", "query": "کیا اس باب کے تحت عدالت کے فیصلے ماتحت عدالتوں پر لاگو ہوتے ہیں؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q594", "query": "عدالت عظمی میں شریعت مرافعہ بینچ میں کس کو مقرر کیا جا سکتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q595", "query": "گورنر کو اپنے فرائض کی انجام دہی میں کس کے مشورے پر عمل کرنا ہوتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q596", "query": "اگر صوبائی اسمبلی تحلیل ہو جائے تو صوبائی اسمبلی میں زیر غور بل کا کیا ہوتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q597", "query": "دستور میں ترمیم کرنے کے بل کی ابتدا کیسے کی جا سکتی ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q598", "query": "اگر کوئی شخص یوم آغاز سے قبل قومی اسمبلی اور صوبائی اسمبلی دونوں کا رکن ہو تو کیا ہوگا؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q599", "query": "سینیٹ کے ارکان کی میعاد کتنی ہوتی ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q600", "query": "کیا کوئی ایوان اپنی رکنیت میں خالی جگہوں کے باوجود کام جاری رکھ سکتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q601", "query": "کیا صدر کسی صوبے کے گورنر کو صوبے سے باہر کے معاملات سنبھالنے کا حکم دے سکتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q602", "query": "پاکستان میں کسی ایوان یا صوبائی اسمبلی کے انتخابی نتائج کو کیسے چیلنج کیا جا سکتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q603", "query": "قومی مالیاتی کمیشن کتنی بار تشکیل دیا جانا چاہیے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q604", "query": "کیا انتظامی عدالتوں یا ٹربیونلز کے فیصلوں کے خلاف عدالت عظمی میں اپیل کی جا سکتی ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q605", "query": "اگر کسی خدمت کے لیے مختص کردہ بجٹ مالی سال کے دوران ناکافی ہو تو کیا ہوتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q606", "query": "کون سے اقدامات کسی شخص کو سنگین غداری کا مجرم بنا سکتے ہیں؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q607", "query": "کیا عدالت عظمی کسی مقدمے کو ایک عدالت عالیہ سے دوسری عدالت عالیہ میں منتقل کر سکتی ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q608", "query": "بلوچستان اور سندھ کے صوبوں کے لیے عدالت عالیہ کے حوالے سے کیا تبدیلی واقع ہوئی؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q609", "query": "وفاق کی صوبوں کے تحفظ کے حوالے سے کیا ذمہ داری ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q610", "query": "اگر صدر صوبائی اسمبلی کی قرارداد کے بغیر داخلی خلفشار کی وجہ سے ہنگامی حالت کا اعلان کرے تو کیا ہونا چاہیے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q611", "query": "کیا وفاقی حکومت صوبے کو مواصلاتی ڈھانچے کے بارے میں ہدایات دے سکتی ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q612", "query": "صدر کو دونوں ایوانوں سے یکجا خطاب کب کرنا ہوتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q613", "query": "کیا 1977ء اور 2002ء کے فرامین کے تحت منعقد شدہ انتخابات کا کوئی قانونی اثر ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q614", "query": "مشترکہ مفادات کی کونسل کا چیئرمین کون ہوتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q615", "query": "کیا کسی شخص کو شہادت حاصل کرنے کے لئے اذیت دینا جائز ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q616", "query": "سینیٹ میں اسپیکر اور ڈپٹی اسپیکر کے مساوی عہدے کون سے ہیں؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q617", "query": "مالی بل اپنی قانون سازی کا عمل کہاں سے شروع کرتا ہے؟", "split": "test", "answerable": true, "type": "factoid"}
+{"qid": "legal_q618", "query": "عدالت عظمی کے جج کی عارضی تقرری کتنی دیر تک برقرار رہتی ہے؟", "split": "test", "answerable": true, "type": "factoid"}
