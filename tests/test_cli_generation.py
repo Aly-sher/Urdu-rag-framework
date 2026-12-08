@@ -130,7 +130,10 @@ def test_train_retriever_refuses_leaked_eval_queries(tmp_path):
 
 
 def test_align_typology_command(tmp_path):
-    pytest.importorskip("lang2vec.lang2vec")
+    try:
+        import lang2vec.lang2vec
+    except (ImportError, FileNotFoundError):
+        pytest.skip("lang2vec data files missing on this environment")
     r = runner.invoke(app, ["align-typology", "--out", str(tmp_path / "d.json")])
     assert r.exit_code == 0 and "urd-hin" in r.output and (tmp_path / "d.json").exists()
 
