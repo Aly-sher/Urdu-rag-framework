@@ -1,5 +1,7 @@
 import pytest
+
 from urdu_rag.core.hard_negatives import BM25HardNegativeMiner
+
 
 @pytest.fixture
 def miner():
@@ -23,6 +25,6 @@ def test_positive_not_in_negatives(miner):
     positives = [positive]
     triplets = miner.mine_triplets(queries, positives, k_negatives=3)
     
-    for q, p, n in triplets:
+    for _q, p, n in triplets:
         assert p == positive
         assert n != positive, "Hard negative cannot be the positive document!"

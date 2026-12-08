@@ -1,6 +1,7 @@
 ﻿"""Convert LEGAL-UQA dataset to urdu-rag benchmark format."""
 import json
 from pathlib import Path
+
 from urdu_rag.text.normalize import normalize
 
 RAW_TRAIN = Path("data/raw/legal_uqa_train.jsonl")

@@ -9,11 +9,14 @@ venv/
 ENV/
 env/
 
-# Data and Models (too large for GitHub)
-data/
+# Ignore large data and models, but KEEP benchmarks for reproducibility
+data/raw/
+data/clean*/
+data/tokenizer*/
+data/bi_encoder*/
+data/train_triplets.jsonl
 runs/
 *.parquet
-*.jsonl
 *.bin
 *.safetensors
 
@@ -27,14 +30,8 @@ runs/
 .DS_Store
 Thumbs.db
 
-# Logs
+# Logs and Cache
 *.log
 logs/
-
-# Cache
 .cache/
 .huggingface/
-
-# Temporary files
-*.tmp
-*.bak

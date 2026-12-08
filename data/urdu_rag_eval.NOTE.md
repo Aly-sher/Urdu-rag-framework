@@ -1,0 +1,2 @@
+`urdu_rag_eval.jsonl` (5 hand-written query/positive/negative rows) was converted to `benchmark_pilot/` in the standard benchmark
+format. It is a smoke test with n=5 and one annotator, and must not be used for training or reported as a result.

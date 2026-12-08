@@ -1,8 +1,9 @@
-import logging
 import json
+import logging
+from pathlib import Path
+
 import torch
 import torch.nn.functional as F
-from pathlib import Path
 from sentence_transformers import SentenceTransformer
 
 logger = logging.getLogger(__name__)
