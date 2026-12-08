@@ -105,7 +105,7 @@ def test_procrustes_recovers_rotation_and_refuses_underdetermined_regression():
 
 def test_real_uriel_data_hindi_is_closest_to_urdu():
     try:
-        import lang2vec.lang2vec
+        import lang2vec.lang2vec  # noqa: F401
     except (ImportError, FileNotFoundError):
         pytest.skip("lang2vec data files missing on this environment")
     res = TypologicalAligner("urd", ["hin", "fas", "eng"]).compute_distances()
@@ -170,7 +170,7 @@ def test_lang2vec_import_survives_a_shadowing_script_dir_regression(tmp_path):
     import textwrap
 
     try:
-        import lang2vec.lang2vec
+        import lang2vec.lang2vec  # noqa: F401
     except (ImportError, FileNotFoundError):
         pytest.skip("lang2vec data files missing on this environment")
     bindir = tmp_path / "bin"
@@ -194,7 +194,7 @@ def test_real_console_script_runs_align_typology(tmp_path):
     import subprocess
 
     try:
-        import lang2vec.lang2vec
+        import lang2vec.lang2vec  # noqa: F401
     except (ImportError, FileNotFoundError):
         pytest.skip("lang2vec data files missing on this environment")
     exe = shutil.which("urdu-rag")
